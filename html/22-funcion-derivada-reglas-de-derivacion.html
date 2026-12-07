@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx5upauj-33lojw0nl">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>2.2. Función derivada. Reglas de derivación | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../libs/exe_effects/exe_effects.js"> </script>
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<script src="../libs/exe_lightbox/exe_lightbox.js"> </script>
+<link rel="stylesheet" href="../libs/exe_lightbox/exe_lightbox.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx5upauj-33lojw0nl" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</a>
+</li>
+<li> <a href="../html/1-introduccion-a-las-derivadas.html" class="daddy">1. Introducción a las derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/11-tasa-de-variacion-media-y-tasa-de-variacion-ins.html" class="no-ch">1.1. Tasa de variación media y tasa de variación instantánea</a>
+</li>
+<li> <a href="../html/12-concepto-de-derivada.html" class="no-ch">1.2. Concepto de derivada</a>
+</li>
+<li> <a href="../html/13-derivabilidad-de-una-funcion.html" class="no-ch">1.3. Derivabilidad de una función</a>
+</li>
+</ul>
+</li>
+<li class="current-page-parent"> <a href="../html/2-interpretacion-y-calculo-de-derivadas.html" class="daddy">2. Interpretación y cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/21-interpretacion-geometrica-de-la-derivada.html" class="no-ch">2.1. Interpretación geométrica de la derivada</a>
+</li>
+<li class="active"> <a href="../html/22-funcion-derivada-reglas-de-derivacion.html" class="active no-ch">2.2. Función derivada. Reglas de derivación</a>
+</li>
+<li> <a href="../html/23-algebra-de-derivadas.html" class="no-ch">2.3. Álgebra de derivadas</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-especial-selectividad.html" class="no-ch">3. Especial Selectividad</a>
+</li>
+<li> <a href="../html/suplemento-calculo-de-derivadas.html" class="daddy">Suplemento: cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/derivadas-inmediatas.html" class="no-ch">Derivadas inmediatas</a>
+</li>
+<li> <a href="../html/operaciones-con-derivadas.html" class="no-ch">Operaciones con derivadas</a>
+</li>
+<li> <a href="../html/derivadas-compuestas-regla-de-la-cadena.html" class="no-ch">Derivadas compuestas. Regla de la cadena</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx5upauj-33lojw0nl" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivada. Interpretación geométrica. Cálculo de derivadas</p></div>
+<div class="page-header"><h1 class="page-title">2.2. Función derivada. Reglas de derivación</h1></div>
+</header><div id="page-content-page-mx5upauj-33lojw0nl" class="page-content">
+<article id="block-mx5upaum-x4p0zqp5w" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Definición. Función derivada.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-ld0vhn8b7" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-ld0vhn8b7&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p style="text-align: justify;">Si tenemos una función \(f(x)\), denominamos <b><span style="color: #007932;">función derivada de \(\boldsymbol{f(x)}\)</span> </b>respecto a la variable \(x\) a una nueva función que para cada valor \(x\) nos proporciona la derivada de la función en el punto \(x\). A la función derivada de \(f(x)\) la denotaremos \(f'(x)\) .</p>
+<p>\[f'(x)=\lim_{h \to 0}\dfrac{f(x+h)-f(x)}{h}\]</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>Recuerda que con esta definición, la función derivada nos proporciona, para cada punto \(x\), la pendiente de la recta tangente a la función en en punto \(x\).</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-lb36bszdw" class="box caja-naranja boton-naranja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/buho.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Diferentes notaciones para la derivada.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-d3nr19zsl" class="idevice_node text fx-naranja" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-d3nr19zsl&quot;}">
+<div class="exe-text-template">
+    <div class="exe-fx exe-tabs">
+<h2><strong>Notación de Lagrange \(\boldsymbol{f'}\)</strong></h2>
+<p style="text-align: justify;">En la notación de Lagrange, la derivada de \(f\) se expresa como \(f'\) (se pronuncia "f prima" ).<br />Esta notación es probablemente la más común cuando se trabaja con funciones de una variable.<br />Si, en lugar de una función, tenemos una ecuación como \(y=f(x)\), también podemos escribir \(y'\) para representar la derivada.</p>
+<p style="text-align: justify;">Esta notación se extiende a derivadas de orden superior, dando lugar a \(f''(x)\)  («\(f\) segunda de \(x\)» o «\(f\) dos prima de \(x\)») para la derivada segunda, y a \(f'''(x)\)  para la derivada tercera. La derivada cuarta y siguientes se pueden denotar de dos formas:</p>
+<ul>
+<li style="text-align: justify;">
+<p>con números romanos: \(f^{\underset{\LARGE\smile}{\text{IV}} \! )}(x)\) o \(f^{IV}(x)\),</p>
+</li>
+<li style="text-align: justify;">
+<p>con números entre paréntesis: \(f^{\underset{\LARGE\smile}{\text{4}} \! )}(x)\) o \(f^{(4)}(x)\).</p>
+<p>Esta última opción da lugar también a la notación \(f^{(n)}(x)\)  para denotar la derivada \(n\)-ésima de \(f\) .</p>
+</li>
+</ul>
+<h2><strong>Notación de Leibniz \(\boldsymbol{\dfrac{dy}{dx}}\)</strong></h2>
+<p style="text-align: justify;">En la notación de Leibniz, la derivada de \(f\) se expresa como \(\dfrac{d}{dx}f(x)\). Cuando tenemos la ecuación \(y=f(x)\), podemos expresar la derivada como \(\dfrac{dy}{dx}\).<br />Aquí, \(\dfrac{d}{dx}\) sirve como un operador que indica una derivación con respecto a \(x\). Esta notación también nos permite expresar directamente la derivada de una expresión sin usar una función o una variable dependiente. Por ejemplo, la derivada de \(x^2\) se puede expresar como \(\dfrac{d}{dx}(x^2)\).<br />Esta notación, aunque es menos cómoda que la notación de Lagrange, se vuelve muy útil en el cálculo integral, las ecuaciones diferenciales y el cálculo de varias variables.</p>
+<h2><strong>Notación de Newton \(\boldsymbol{\dot y}\)</strong></h2>
+<p>En la notación de Newton, la derivada de \(f\) se expresa como \(\dot f\), y la derivada de \(y=f(x)\), como \(\dot y\).<br />Esta notación es más común en Física y en otras ciencias en las que el cálculo se aplica a contextos del mundo real</p>
+<h2><strong>Notación de Arbogast </strong>\(\boldsymbol{\tilde{D}}\)</h2>
+<p>(también mal llamada "de Euler")</p>
+<p style="text-align: justify;">Debe ser entendido, más que como la propia derivada, como un operador diferencial, que tiene un uso en vectores y álgebra lineal, este es denotado como \(D\) o \(\tilde{D}\) ​ Cuando se aplica a una función \(f(x)\), se define mediante \((Df)(x)=(\tilde{D}f)(x)=\dfrac{df(x)}{dx}=f'(x)\) .</p>
+<p style="text-align: justify;">Para derivadas de grado superior se usa: \(D^2 f\)  para una segunda derivada, \(D^3 f\)  para una tercera derivada, ...</p>
+<p style="text-align: justify;">Esta notación también permite explicitar la respectiva variable de la derivada: \(D_x y\)  para la primera derivada, \(D^2_x y\)  para la segunda derivada, ...</p>
+<p style="text-align: justify;">Cuando f es una función de diferentes variables, es habitual usar \(\partial\)  en lugar de \(D\)  como anteriormente establecido, pero, de la misma forma, los subíndices del símbolo de derivada parcial indican la variable correspondiente de la derivada:</p>
+<p style="text-align: justify;">\( \partial_x f=\dfrac{\partial f}{\partial x}\)</p>
+<p style="text-align: justify;">Tiene mayor uso en ecuaciones diferenciales y álgebra diferencial.</p>
+</div>
+</div>
+</div><div id="idevice-mx5upaum-npbg1r9tz" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-npbg1r9tz&quot;}">
+<div class="exe-text-template">
+    <p>¿Cómo sería la derivada del kétchup?  <strong><a href="#t938a95d4-b9ed-05af-5f1b-a7f2424db418" style="background-color: #f57c00; /* color naranja */border: none; color: white; padding: 15px 32px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; margin: 4px 2px; cursor: pointer; border-radius: 12px; box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);" title="Derivada del ketchup" class="exe-dialog-link" rel="lightbox" id="link938a95d4-b9ed-05af-5f1b-a7f2424db418">Pulsa aquí para verla</a></strong></p>
+<div id="t938a95d4-b9ed-05af-5f1b-a7f2424db418" class="exe-dialog-text js-hidden">
+<p style="text-align: center;"><img src="../content/resources/k3.jpg" width="300" height="300" alt="" /></p>
+</div>
+</div>
+</div>
+</div>
+</article><article id="block-mx60403v-jyac37vjn" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796208411018-sg3zublyk" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796208411018-sg3zublyk&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+<div style="flex: 1 1 320px;">
+<p style="margin-top: 0px; text-align: justify;">En la construcción de una carretera, uno de los elementos que requiere especial cuidado es el trazado de las curvas: dependiendo de lo cerrada que sea cada una, deberá tener mayor o menor peralte para evitar que los coches se salgan de la vía.</p>
+<p style="margin-bottom: 0px; text-align: justify;">En un nuevo proyecto, uno de estos tramos curvos se adapta perfectamente a la función \(f(x) = x^2\). Los técnicos necesitan una función que les proporcione, en cada punto de la curva, la pendiente de la recta tangente a la misma. ¿Puedes ayudarles?</p>
+</div>
+<div style="flex: 0 0 240px; margin: 0 auto; text-align: center;"><img src="../content/resources/carretera.jpg" alt="Curva en carretera" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; background-color: #ffffff;" /></div>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Cálculo de la función derivada \(f'(x)\) mediante la definición</h4>
+<p>La función que proporciona la pendiente de la recta tangente en cada punto \(x\) de la curva es la <strong>función derivada \(f'(x)\)</strong>. La calculamos aplicando su definición como límite:</p>
+<p style="text-align: center; margin: 10px 0;">\[ f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h} \]</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Sustituimos \(\boldsymbol{f(x) = x^2}\) y desarrollamos el cuadrado del binomio</strong></p>
+<p style="text-align: center;">\[ f'(x) = \lim_{h \to 0} \frac{(x + h)^2 - x^2}{h} = \lim_{h \to 0} \frac{\cancel{x^2} + 2xh + h^2 - \cancel{x^2}}{h} = \lim_{h \to 0} \frac{2xh + h^2}{h} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Simplificamos y evaluamos el límite cuando \(\boldsymbol{h \to 0}\)</strong></p>
+<p>Sacamos factor común \(h\) en el numerador y simplificamos con el denominador:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(x) = \lim_{h \to 0} \frac{\cancel{h}(2x + h)}{\cancel{h}} = \lim_{h \to 0} (2x + h) = 2x + 0 = \boldsymbol{2x} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución final:</strong> La función que proporciona la pendiente de la recta tangente en cada punto de la curva es <strong>\(\boldsymbol{f'(x) = 2x}\)</strong>.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx60f9td-3wcszmmr4" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_culturales.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Tabla de derivadas</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796208936816-w2ixawpg1" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796208936816-w2ixawpg1&quot;}">
+<div class="exe-text-template">
+    <div style="font-family: 'Segoe UI', Arial, sans-serif; color: #333333; line-height: 1.6;">
+<p style="margin-top: 0px; text-align: justify;">Por lo general, a la hora de derivar una función no aplicamos la definición de derivada tal como hemos hecho en el ejercicio resuelto anterior, sino una serie de reglas de derivación predeterminadas. En las siguientes tablas te ofrecemos un listado de las mismas, donde se muestra una serie de funciones con su derivada al lado. Como has podido observar, todos los resultados que aparecen son fruto de aplicar la definición de derivada de una función. Es conveniente aprenderse estas tablas para no tener que recurrir una y otra vez a la definición cada vez que necesitemos derivar una función.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; align-items: stretch; margin: 20px 0;"><!-- Tabla 1 -->
+<div style="flex: 1 1 320px; border: 2px solid #007932; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); background-color: #ffffff;">
+<table style="width: 100%; height: 100%; border-collapse: collapse; text-align: center;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff;">
+<th style="padding: 14px 10px; border-right: 1px solid #ffffff; width: 45%; font-size: 1.05em;">Función</th>
+<th style="padding: 14px 10px; width: 55%; font-size: 1.05em;">Derivada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = k \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = 0 \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \sqrt{x} \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = \dfrac{1}{2\sqrt{x}} \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = e^x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = e^x \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \ln x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = \dfrac{1}{x} \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \operatorname{sen} x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = \cos x \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \cos x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = -\operatorname{sen} x \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-right: 1px solid #d1fae5;">\( f(x) = \operatorname{tg} x \)</td>
+<td style="padding: 14px 10px;">\( f'(x) = \dfrac{1}{\cos^2 x} \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Tabla 2 -->
+<div style="flex: 1 1 320px; border: 2px solid #007932; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); background-color: #ffffff;">
+<table style="width: 100%; height: 100%; border-collapse: collapse; text-align: center;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff;">
+<th style="padding: 14px 10px; border-right: 1px solid #ffffff; width: 45%; font-size: 1.05em;">Función</th>
+<th style="padding: 14px 10px; width: 55%; font-size: 1.05em;">Derivada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = x^n \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = n x^{n-1} \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \sqrt[n]{x} \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = \dfrac{1}{n\sqrt[n]{x^{n-1}}} \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = a^x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = a^x \ln a \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \log_a x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = \dfrac{1}{x}\log_a e \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \operatorname{arcsen} x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = \dfrac{1}{\sqrt{1 - x^2}} \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \operatorname{arccos} x \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f'(x) = -\dfrac{1}{\sqrt{1 - x^2}} \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-right: 1px solid #d1fae5;">\( f(x) = \operatorname{arctg} x \)</td>
+<td style="padding: 14px 10px;">\( f'(x) = \dfrac{1}{1 + x^2} \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-x23lk41dx" class="box caja-roja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/bidio.gif" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Vídeos</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-d2eypz9l6" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-d2eypz9l6&quot;}">
+<div class="exe-text-template">
+    <p>En este vídeo puedes ver varios ejemplos de cómo derivar una función aplicando las reglas de arriba: <a href="https://youtu.be/54XQUqbCbro?si=1jE8AbEhc5DRsAex" target="_blank" title="" rel="noopener"><img src="../content/resources/youtube.png" width="50" height="50" alt="" /></a></p>
+<p>Aquí tienes un curso para aprender a derivar: <a href="https://www.youtube.com/watch?v=tROqVzrZbLs&amp;list=PLeQoJ3Ik_5BiKXZ_IWKP77zm6bzleFnge" target="_blank" title="" rel="noopener"><img src="../content/resources/youtube.png" width="50" height="50" alt="" /></a></p>
+</div>
+</div>
+</div>
+</article><article id="block-mx61lhn4-5tnu72u8y" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796210906511-ek0j13zgv" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796210906511-ek0j13zgv&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Calcula la derivada de las siguientes funciones:</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 16px; margin: 12px 0 4px 0;"><span><strong>a)</strong> \(f(x) = 3\)</span> <span><strong>b)</strong> \(g(x) = \operatorname{sen} x\)</span> <span><strong>c)</strong> \(h(x) = x^5\)</span> <span><strong>d)</strong> \(m(x) = \sqrt{x^7}\)</span></div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Cálculo de las derivadas aplicando la tabla de derivadas</h4>
+<p>Para resolver cada apartado basta con aplicar directamente las reglas básicas de la tabla de derivadas:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>a) \(\boldsymbol{f(x) = 3}\)</strong></p>
+<p style="margin-bottom: 0;">La derivada de una función constante es siempre cero:</p>
+<p style="text-align: center; margin: 8px 0 0 0;">\[ f'(x) = \boldsymbol{0} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>b) \(\boldsymbol{g(x) = \operatorname{sen} x}\)</strong></p>
+<p style="margin-bottom: 0;">Aplicando la derivada inmediata de la función seno:</p>
+<p style="text-align: center; margin: 8px 0 0 0;">\[ g'(x) = \boldsymbol{\cos x} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>c) \(\boldsymbol{h(x) = x^5}\)</strong></p>
+<p style="margin-bottom: 0;">Aplicamos la regla de la potencia \(\left(x^n\right)' = n \cdot x^{n-1}\):</p>
+<p style="text-align: center; margin: 8px 0 0 0;">\[ h'(x) = 5x^{5 - 1} = \boldsymbol{5x^4} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>d) \(\boldsymbol{m(x) = \sqrt{x^7}}\)</strong></p>
+<p>Reescribimos primero la raíz como una potencia de exponente fraccionario: \(m(x) = \sqrt{x^7} = x^{\frac{7}{2}}\). Ahora aplicamos la regla de la potencia:</p>
+<p style="text-align: center; margin: 8px 0 0 0;">\[ m'(x) = \frac{7}{2}x^{\frac{7}{2} - 1} = \frac{7}{2}x^{\frac{5}{2}} = \boldsymbol{\frac{7\sqrt{x^5}}{2}} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Resumen de soluciones:</strong>   <strong>a)</strong> \(f'(x) = 0\)  |  <strong>b)</strong> \(g'(x) = \cos x\)  |  <strong>c)</strong> \(h'(x) = 5x^4\)  |  <strong>d)</strong> \(m'(x) = \dfrac{7\sqrt{x^5}}{2}\)</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx60rxf0-fz81xglgg" class="box sin-nada">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796209527275-79jw162hc" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796209527275-79jw162hc&quot;}">
+<div class="exe-text-template">
+    <style>
+    #cd1-wrapper * { box-sizing: border-box; }
+    #cd1-wrapper .cd1-card {
+      background-color: #f0fdf4 !important;
+      border: 2px solid #007932 !important;
+      border-radius: 12px !important;
+      padding: 20px !important;
+      box-shadow: 0 4px 8px rgba(0, 121, 50, 0.08) !important;
+    }
+    #cd1-wrapper .cd1-title {
+      color: #007932 !important;
+      font-size: 1.35rem !important;
+      font-weight: 800 !important;
+      text-align: center !important;
+      margin: 0 0 6px 0 !important;
+      border-bottom: 2px solid #bbf7d0 !important;
+      padding-bottom: 10px !important;
+    }
+    #cd1-wrapper .cd1-subtitle {
+      text-align: center !important;
+      color: #475569 !important;
+      font-size: 0.95rem !important;
+      margin: 0 0 18px 0 !important;
+    }
+    #cd1-wrapper .cd1-input-row {
+      display: flex !important;
+      align-items: center !important;
+      gap: 10px !important;
+      flex-wrap: wrap !important;
+      margin-bottom: 14px !important;
+    }
+    #cd1-wrapper .cd1-fx-label {
+      font-size: 1.2rem !important;
+      font-weight: 800 !important;
+      color: #007932 !important;
+      white-space: nowrap !important;
+    }
+    #cd1-wrapper .cd1-input {
+      flex: 1 1 240px !important;
+      padding: 10px 14px !important;
+      font-size: 1.1rem !important;
+      font-family: 'Consolas', 'Courier New', monospace !important;
+      border: 2px solid #86efac !important;
+      border-radius: 8px !important;
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+      outline: none !important;
+    }
+    #cd1-wrapper .cd1-input:focus {
+      border-color: #007932 !important;
+      box-shadow: 0 0 0 3px rgba(0, 121, 50, 0.12) !important;
+    }
+    #cd1-wrapper .cd1-x0-box {
+      display: flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+      background: #ffffff !important;
+      border: 1px solid #bbf7d0 !important;
+      border-radius: 8px !important;
+      padding: 6px 10px !important;
+    }
+    #cd1-wrapper .cd1-x0-input {
+      width: 72px !important;
+      padding: 6px 8px !important;
+      font-size: 1rem !important;
+      text-align: center !important;
+      border: 1px solid #86efac !important;
+      border-radius: 6px !important;
+      background: #f8fafc !important;
+      color: #0f172a !important;
+      outline: none !important;
+    }
+    #cd1-wrapper .cd1-keypad {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 6px !important;
+      justify-content: center !important;
+      margin-bottom: 16px !important;
+      background: #ffffff !important;
+      padding: 12px !important;
+      border-radius: 8px !important;
+      border: 1px solid #dcfce7 !important;
+    }
+    #cd1-wrapper .cd1-key {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 6px 11px !important;
+      background-color: #ecfdf5 !important;
+      color: #065f46 !important;
+      border: 1px solid #6ee7b7 !important;
+      border-radius: 6px !important;
+      font-size: 0.92rem !important;
+      font-weight: 700 !important;
+      cursor: pointer !important;
+      user-select: none !important;
+      transition: background-color 0.15s ease, transform 0.1s ease !important;
+    }
+    #cd1-wrapper .cd1-key:hover {
+      background-color: #d1fae5 !important;
+      border-color: #007932 !important;
+      transform: translateY(-1px) !important;
+    }
+    #cd1-wrapper .cd1-actions {
+      display: flex !important;
+      justify-content: center !important;
+      gap: 10px !important;
+      flex-wrap: wrap !important;
+      margin-bottom: 16px !important;
+    }
+    #cd1-wrapper .cd1-btn-primary {
+      display: inline-block !important;
+      background-color: #007932 !important;
+      color: #ffffff !important;
+      border: 2px solid #007932 !important;
+      padding: 10px 22px !important;
+      border-radius: 8px !important;
+      font-size: 1rem !important;
+      font-weight: 700 !important;
+      cursor: pointer !important;
+      user-select: none !important;
+      transition: background-color 0.15s ease !important;
+    }
+    #cd1-wrapper .cd1-btn-primary:hover {
+      background-color: #005a25 !important;
+      border-color: #005a25 !important;
+    }
+    #cd1-wrapper .cd1-btn-secondary {
+      display: inline-block !important;
+      background-color: #ffffff !important;
+      color: #007932 !important;
+      border: 2px solid #007932 !important;
+      padding: 10px 18px !important;
+      border-radius: 8px !important;
+      font-size: 1rem !important;
+      font-weight: 700 !important;
+      cursor: pointer !important;
+      user-select: none !important;
+      transition: background-color 0.15s ease !important;
+    }
+    #cd1-wrapper .cd1-btn-secondary:hover {
+      background-color: #dcfce7 !important;
+    }
+    #cd1-wrapper .cd1-examples {
+      display: flex !important;
+      flex-wrap: wrap !important;
+      gap: 6px !important;
+      justify-content: center !important;
+      align-items: center !important;
+      margin-bottom: 14px !important;
+      font-size: 0.85rem !important;
+      color: #475569 !important;
+    }
+    #cd1-wrapper .cd1-chip {
+      display: inline-block !important;
+      padding: 3px 9px !important;
+      background-color: #ffffff !important;
+      color: #007932 !important;
+      border: 1px dashed #86efac !important;
+      border-radius: 14px !important;
+      cursor: pointer !important;
+      font-family: 'Consolas', monospace !important;
+      font-weight: 600 !important;
+      user-select: none !important;
+    }
+    #cd1-wrapper .cd1-chip:hover {
+      background-color: #dcfce7 !important;
+    }
+    #cd1-wrapper .cd1-result-box {
+      display: none;
+      background-color: #ffffff !important;
+      border: 2px dashed #007932 !important;
+      border-radius: 10px !important;
+      padding: 18px !important;
+      text-align: center !important;
+      overflow-x: auto !important;
+    }
+    #cd1-wrapper .cd1-error-box {
+      display: none;
+      background-color: #fef2f2 !important;
+      border: 1px solid #fecaca !important;
+      color: #b91c1c !important;
+      border-radius: 8px !important;
+      padding: 12px 15px !important;
+      font-weight: 600 !important;
+      text-align: center !important;
+      margin-top: 10px !important;
+    }
+    #cd1-wrapper .cd1-res-label {
+      font-size: 0.9rem !important;
+      font-weight: 700 !important;
+      color: #007932 !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.4px !important;
+      margin-bottom: 6px !important;
+    }
+    #cd1-wrapper .cd1-res-math {
+      font-size: 1.25rem !important;
+      color: #0f172a !important;
+      margin: 6px 0 14px 0 !important;
+    }
+    #cd1-wrapper .cd1-help-note {
+      font-size: 0.82rem !important;
+      color: #64748b !important;
+      text-align: center !important;
+      margin-top: 12px !important;
+    }
+  </style>
+<div id="cd1-wrapper" style="width: 100%; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; color: #1e293b;">
+<div class="cd1-card">
+<div class="cd1-title">Calculadora de Derivadas</div>
+<p class="cd1-subtitle">Escribe una función \(f(x)\) o usa los botones rápidos para obtener su derivada \(f'(x)\).</p>
+<div class="cd1-input-row"><span class="cd1-fx-label">\(f(x) =\)</span> <input type="text" id="cd1-expr" class="cd1-input" placeholder="Ej.: 3x^4 - 2sen(x) + ln(x)" autocomplete="off" />
+<div class="cd1-x0-box" title="Opcional: evalúa la derivada en un punto"><span style="font-weight: bold; color: #007932; font-size: 0.95rem;">\(x_0 =\)</span> <input type="text" id="cd1-x0" class="cd1-x0-input" placeholder="opc." autocomplete="off" /></div>
+</div>
+<div class="cd1-keypad" id="cd1-keypad">
+<div role="button" class="cd1-key" data-ins="x^" tabindex="0">xⁿ</div>
+<div role="button" class="cd1-key" data-ins="sqrt(x)" tabindex="0">√x</div>
+<div role="button" class="cd1-key" data-ins="raiz(3, x)" tabindex="0">ⁿ√x</div>
+<div role="button" class="cd1-key" data-ins="e^x" tabindex="0">eˣ</div>
+<div role="button" class="cd1-key" data-ins="2^x" tabindex="0">aˣ</div>
+<div role="button" class="cd1-key" data-ins="ln(x)" tabindex="0">ln(x)</div>
+<div role="button" class="cd1-key" data-ins="log(2, x)" tabindex="0">logₐ(x)</div>
+<div role="button" class="cd1-key" data-ins="sen(x)" tabindex="0">sen(x)</div>
+<div role="button" class="cd1-key" data-ins="cos(x)" tabindex="0">cos(x)</div>
+<div role="button" class="cd1-key" data-ins="tg(x)" tabindex="0">tg(x)</div>
+<div role="button" class="cd1-key" data-ins="arcsen(x)" tabindex="0">arcsen(x)</div>
+<div role="button" class="cd1-key" data-ins="arcos(x)" tabindex="0">arcos(x)</div>
+<div role="button" class="cd1-key" data-ins="arctg(x)" tabindex="0">arctg(x)</div>
+<div role="button" class="cd1-key" data-ins=" + " tabindex="0">+</div>
+<div role="button" class="cd1-key" data-ins=" - " tabindex="0">−</div>
+<div role="button" class="cd1-key" data-ins=" * " tabindex="0">·</div>
+<div role="button" class="cd1-key" data-ins=" / " tabindex="0">/</div>
+<div role="button" class="cd1-key" data-ins="(" tabindex="0">(</div>
+<div role="button" class="cd1-key" data-ins=")" tabindex="0">)</div>
+</div>
+<div class="cd1-examples" id="cd1-examples"><span>Pruebas rápidas:</span> <span class="cd1-chip" data-ex="5x^3 - 2x + 7">5x^3 - 2x + 7</span> <span class="cd1-chip" data-ex="sqrt(x) + raiz(3, x)">sqrt(x) + raiz(3, x)</span> <span class="cd1-chip" data-ex="e^x + 3^x">e^x + 3^x</span> <span class="cd1-chip" data-ex="ln(x) + log(2, x)">ln(x) + log(2, x)</span> <span class="cd1-chip" data-ex="sen(x) + arctg(x)">sen(x) + arctg(x)</span></div>
+<div class="cd1-actions">
+<div role="button" id="cd1-btn-calc" class="cd1-btn-primary" tabindex="0">Calcular derivada</div>
+<div role="button" id="cd1-btn-clear" class="cd1-btn-secondary" tabindex="0">Borrar</div>
+</div>
+<div id="cd1-error" class="cd1-error-box"></div>
+<div id="cd1-result" class="cd1-result-box">
+<div class="cd1-res-label">Función introducida</div>
+<div id="cd1-out-fx" class="cd1-res-math"></div>
+<div class="cd1-res-label">Derivada</div>
+<div id="cd1-out-dfx" class="cd1-res-math"></div>
+<div id="cd1-eval-wrap" style="display: none; border-top: 1px solid #dcfce7; padding-top: 12px; margin-top: 8px;">
+<div class="cd1-res-label">Valor en el punto</div>
+<div id="cd1-out-eval" class="cd1-res-math" style="margin-bottom: 0 !important;"></div>
+</div>
+</div>
+<div class="cd1-help-note">Sintaxis admitida: potencias con <strong>^</strong>, raíz cuadrada <strong>sqrt(x)</strong>, raíz enésima <strong>raiz(n, x)</strong> y logaritmo en base <em>a</em> con <strong>log(a, x)</strong>.</div>
+</div>
+</div>
+<p>
+<script>
+(function() {
+  /* ===== 1. TOKENIZADOR ===== */
+  const FUNCS = ['arcsen','arccos','arcos','arctg','asin','acos','atan','sen','sin','cos','tg','tan','ln','log','sqrt','raiz','root'];
+
+  function tokenize(input) {
+    let s = input.replace(/,/g, function(m, idx, str) {
+      return ',';
+    }).replace(/\s+/g, '');
+    let tokens = [];
+    let i = 0;
+
+    while (i < s.length) {
+      let ch = s[i];
+
+      if (/[0-9.]/.test(ch)) {
+        let num = '';
+        while (i < s.length && /[0-9.]/.test(s[i])) num += s[i++];
+        if (isNaN(parseFloat(num))) throw new Error('Número no válido: ' + num);
+        tokens.push({ type: 'num', val: parseFloat(num) });
+        continue;
+      }
+
+      if (/[a-zA-Z]/.test(ch)) {
+        let matched = null;
+        let rest = s.slice(i).toLowerCase();
+        for (let f of FUNCS) {
+          if (rest.startsWith(f)) {
+            matched = f;
+            break;
+          }
+        }
+        if (matched) {
+          tokens.push({ type: 'func', val: matched });
+          i += matched.length;
+          continue;
+        }
+        if (rest.startsWith('pi')) {
+          tokens.push({ type: 'const', val: 'pi' });
+          i += 2;
+          continue;
+        }
+        let low = ch.toLowerCase();
+        if (low === 'x') {
+          tokens.push({ type: 'var', val: 'x' });
+          i++;
+          continue;
+        }
+        if (low === 'e') {
+          tokens.push({ type: 'const', val: 'e' });
+          i++;
+          continue;
+        }
+        throw new Error('Símbolo no reconocido: "' + ch + '"');
+      }
+
+      if ('+-*/^(),'.indexOf(ch) !== -1) {
+        tokens.push({ type: 'op', val: ch });
+        i++;
+        continue;
+      }
+
+      throw new Error('Carácter no admitido: "' + ch + '"');
+    }
+
+    // Multiplicación implícita: 3x, 2sen(x), x(x+1), (x+1)(x-1), 2e^x
+    let out = [];
+    for (let j = 0; j < tokens.length; j++) {
+      let cur = tokens[j];
+      out.push(cur);
+      if (j + 1 < tokens.length) {
+        let nxt = tokens[j + 1];
+        let leftOk = (cur.type === 'num' || cur.type === 'var' || cur.type === 'const' || (cur.type === 'op' && cur.val === ')'));
+        let rightOk = (nxt.type === 'var' || nxt.type === 'const' || nxt.type === 'func' || (nxt.type === 'op' && nxt.val === '('));
+        if (leftOk && rightOk) {
+          out.push({ type: 'op', val: '*' });
+        }
+      }
+    }
+    return out;
+  }
+
+  /* ===== 2. PARSER (AST) ===== */
+  function parse(tokens) {
+    let pos = 0;
+    function peek() { return tokens[pos] || null; }
+    function consume() { return tokens[pos++]; }
+
+    function parseExpr() {
+      let node = parseTerm();
+      while (peek() && peek().type === 'op' && (peek().val === '+' || peek().val === '-')) {
+        let op = consume().val;
+        node = { type: 'bin', op: op, left: node, right: parseTerm() };
+      }
+      return node;
+    }
+
+    function parseTerm() {
+      let node = parsePower();
+      while (peek() && peek().type === 'op' && (peek().val === '*' || peek().val === '/')) {
+        let op = consume().val;
+        node = { type: 'bin', op: op, left: node, right: parsePower() };
+      }
+      return node;
+    }
+
+    function parsePower() {
+      let base = parseUnary();
+      if (peek() && peek().type === 'op' && peek().val === '^') {
+        consume();
+        let exp = parsePower();
+        return { type: 'bin', op: '^', left: base, right: exp };
+      }
+      return base;
+    }
+
+    function parseUnary() {
+      if (peek() && peek().type === 'op' && peek().val === '-') {
+        consume();
+        return { type: 'neg', arg: parseUnary() };
+      }
+      if (peek() && peek().type === 'op' && peek().val === '+') {
+        consume();
+        return parseUnary();
+      }
+      return parsePrimary();
+    }
+
+    function parsePrimary() {
+      let tok = peek();
+      if (!tok) throw new Error('Expresión incompleta.');
+
+      if (tok.type === 'num') { consume(); return { type: 'num', val: tok.val }; }
+      if (tok.type === 'var') { consume(); return { type: 'var', val: 'x' }; }
+      if (tok.type === 'const') { consume(); return { type: 'const', val: tok.val }; }
+
+      if (tok.type === 'func') {
+        let fname = consume().val;
+        if (fname === 'sin') fname = 'sen';
+        if (fname === 'tan') fname = 'tg';
+        if (fname === 'asin') fname = 'arcsen';
+        if (fname === 'arccos' || fname === 'acos') fname = 'arcos';
+        if (fname === 'atan') fname = 'arctg';
+        if (fname === 'root') fname = 'raiz';
+
+        let args = [];
+        if (peek() && peek().type === 'op' && peek().val === '(') {
+          consume();
+          args.push(parseExpr());
+          while (peek() && peek().type === 'op' && peek().val === ',') {
+            consume();
+            args.push(parseExpr());
+          }
+          if (!peek() || peek().val !== ')') throw new Error('Falta un paréntesis de cierre ")".');
+          consume();
+        } else {
+          args.push(parseUnary());
+        }
+
+        if (fname === 'raiz' && args.length === 1) {
+          return { type: 'func', name: 'sqrt', args: args };
+        }
+        if (fname === 'raiz' && args.length !== 2) {
+          throw new Error('Usa raiz(n, x), por ejemplo raiz(3, x).');
+        }
+        if (fname === 'log' && args.length === 1) {
+          return { type: 'func', name: 'log', args: [{ type: 'num', val: 10 }, args[0]] };
+        }
+        if (fname === 'log' && args.length !== 2) {
+          throw new Error('Usa log(base, x), por ejemplo log(2, x).');
+        }
+        return { type: 'func', name: fname, args: args };
+      }
+
+      if (tok.type === 'op' && tok.val === '(') {
+        consume();
+        let node = parseExpr();
+        if (!peek() || peek().val !== ')') throw new Error('Falta un paréntesis de cierre ")".');
+        consume();
+        return node;
+      }
+
+      throw new Error('Error de sintaxis cerca de "' + tok.val + '".');
+    }
+
+    let ast = parseExpr();
+    if (pos < tokens.length) throw new Error('Sobra texto al final de la expresión.');
+    return ast;
+  }
+
+  /* ===== 3. UTILIDADES AST ===== */
+  function N(v) { return { type: 'num', val: v }; }
+  function B(op, l, r) { return { type: 'bin', op: op, left: l, right: r }; }
+  function F(name, args) { return { type: 'func', name: name, args: args }; }
+  function NEG(a) { return { type: 'neg', arg: a }; }
+
+  function hasX(node) {
+    if (!node) return false;
+    if (node.type === 'var') return true;
+    if (node.type === 'num' || node.type === 'const') return false;
+    if (node.type === 'neg') return hasX(node.arg);
+    if (node.type === 'bin') return hasX(node.left) || hasX(node.right);
+    if (node.type === 'func') return node.args.some(hasX);
+    return false;
+  }
+
+  /* ===== 4. MOTOR DE DERIVACIÓN SIMBÓLICA ===== */
+  function diff(node) {
+    if (!hasX(node)) return N(0);
+    if (node.type === 'var') return N(1);
+    if (node.type === 'neg') return NEG(diff(node.arg));
+
+    if (node.type === 'bin') {
+      let u = node.left, v = node.right;
+      let du = diff(u), dv = diff(v);
+
+      if (node.op === '+') return B('+', du, dv);
+      if (node.op === '-') return B('-', du, dv);
+      if (node.op === '*') {
+        if (!hasX(u)) return B('*', u, dv);
+        if (!hasX(v)) return B('*', du, v);
+        return B('+', B('*', du, v), B('*', u, dv));
+      }
+      if (node.op === '/') {
+        if (!hasX(v)) return B('/', du, v);
+        return B('/', B('-', B('*', du, v), B('*', u, dv)), B('^', v, N(2)));
+      }
+      if (node.op === '^') {
+        // Caso u(x)^n
+        if (!hasX(v)) {
+          return B('*', B('*', v, B('^', u, B('-', v, N(1)))), du);
+        }
+        // Caso e^v(x) o a^v(x)
+        if (!hasX(u)) {
+          if (u.type === 'const' && u.val === 'e') {
+            return B('*', B('^', u, v), dv);
+          }
+          return B('*', B('*', B('^', u, v), F('ln', [u])), dv);
+        }
+        // Caso general u(x)^v(x)
+        return B('*', B('^', u, v), B('+', B('*', dv, F('ln', [u])), B('*', v, B('/', du, u))));
+      }
+    }
+
+    if (node.type === 'func') {
+      let name = node.name;
+      if (name === 'sqrt') {
+        let u = node.args[0], du = diff(u);
+        return B('/', du, B('*', N(2), F('sqrt', [u])));
+      }
+      if (name === 'raiz') {
+        let n = node.args[0], u = node.args[1], du = diff(u);
+        let denom = B('*', n, F('raiz', [n, B('^', u, B('-', n, N(1)))]));
+        return B('/', du, denom);
+      }
+      if (name === 'ln') {
+        let u = node.args[0], du = diff(u);
+        return B('/', du, u);
+      }
+      if (name === 'log') {
+        let a = node.args[0], u = node.args[1], du = diff(u);
+        return B('*', B('/', du, u), F('log', [a, { type: 'const', val: 'e' }]));
+      }
+      if (name === 'sen') {
+        let u = node.args[0], du = diff(u);
+        return B('*', F('cos', [u]), du);
+      }
+      if (name === 'cos') {
+        let u = node.args[0], du = diff(u);
+        return B('*', NEG(F('sen', [u])), du);
+      }
+      if (name === 'tg') {
+        let u = node.args[0], du = diff(u);
+        return B('/', du, B('^', F('cos', [u]), N(2)));
+      }
+      if (name === 'arcsen') {
+        let u = node.args[0], du = diff(u);
+        return B('/', du, F('sqrt', [B('-', N(1), B('^', u, N(2)))]));
+      }
+      if (name === 'arcos') {
+        let u = node.args[0], du = diff(u);
+        return NEG(B('/', du, F('sqrt', [B('-', N(1), B('^', u, N(2)))])));
+      }
+      if (name === 'arctg') {
+        let u = node.args[0], du = diff(u);
+        return B('/', du, B('+', N(1), B('^', u, N(2))));
+      }
+    }
+    return N(0);
+  }
+
+  /* ===== 5. SIMPLIFICADOR ALGEBRAICO ===== */
+  function simplify(node) {
+    if (!node) return node;
+    if (node.type === 'num' || node.type === 'var' || node.type === 'const') return node;
+
+    if (node.type === 'neg') {
+      let a = simplify(node.arg);
+      if (a.type === 'num') return N(-a.val);
+      if (a.type === 'neg') return a.arg;
+      return NEG(a);
+    }
+
+    if (node.type === 'func') {
+      return F(node.name, node.args.map(simplify));
+    }
+
+    if (node.type === 'bin') {
+      let l = simplify(node.left);
+      let r = simplify(node.right);
+      let op = node.op;
+
+      if (op === '+') {
+        if (l.type === 'num' && l.val === 0) return r;
+        if (r.type === 'num' && r.val === 0) return l;
+        if (l.type === 'num' && r.type === 'num') return N(roundClean(l.val + r.val));
+        if (r.type === 'neg') return simplify(B('-', l, r.arg));
+        if (r.type === 'num' && r.val < 0) return B('-', l, N(-r.val));
+        return B('+', l, r);
+      }
+
+      if (op === '-') {
+        if (r.type === 'num' && r.val === 0) return l;
+        if (l.type === 'num' && l.val === 0) return simplify(NEG(r));
+        if (l.type === 'num' && r.type === 'num') return N(roundClean(l.val - r.val));
+        if (r.type === 'neg') return simplify(B('+', l, r.arg));
+        if (r.type === 'num' && r.val < 0) return B('+', l, N(-r.val));
+        return B('-', l, r);
+      }
+
+      if (op === '*') {
+        if ((l.type === 'num' && l.val === 0) || (r.type === 'num' && r.val === 0)) return N(0);
+        if (l.type === 'num' && l.val === 1) return r;
+        if (r.type === 'num' && r.val === 1) return l;
+        if (l.type === 'num' && l.val === -1) return simplify(NEG(r));
+        if (r.type === 'num' && r.val === -1) return simplify(NEG(l));
+        if (l.type === 'num' && r.type === 'num') return N(roundClean(l.val * r.val));
+        if (l.type === 'neg' && r.type === 'neg') return simplify(B('*', l.arg, r.arg));
+        if (l.type === 'neg') return simplify(NEG(B('*', l.arg, r)));
+        if (r.type === 'neg') return simplify(NEG(B('*', l, r.arg)));
+        if (r.type === 'num' && l.type !== 'num') return simplify(B('*', r, l));
+        if (l.type === 'num' && r.type === 'bin' && r.op === '*' && r.left.type === 'num') {
+          return simplify(B('*', N(roundClean(l.val * r.left.val)), r.right));
+        }
+        if (l.type === 'num' && r.type === 'bin' && r.op === '/') {
+          return simplify(B('/', B('*', l, r.left), r.right));
+        }
+        return B('*', l, r);
+      }
+
+      if (op === '/') {
+        if (l.type === 'num' && l.val === 0) return N(0);
+        if (r.type === 'num' && r.val === 1) return l;
+        if (r.type === 'num' && r.val === -1) return simplify(NEG(l));
+        if (l.type === 'neg' && r.type === 'neg') return simplify(B('/', l.arg, r.arg));
+        if (l.type === 'neg') return simplify(NEG(B('/', l.arg, r)));
+        return B('/', l, r);
+      }
+
+      if (op === '^') {
+        if (r.type === 'num' && r.val === 0) return N(1);
+        if (r.type === 'num' && r.val === 1) return l;
+        if (l.type === 'num' && l.val === 0) return N(0);
+        if (l.type === 'num' && l.val === 1) return N(1);
+        return B('^', l, r);
+      }
+    }
+    return node;
+  }
+
+  function roundClean(v) {
+    return Math.round(v * 1e10) / 1e10;
+  }
+
+  /* ===== 6. FORMATEADOR LATEX ===== */
+  function prec(node) {
+    if (!node) return 10;
+    if (node.type === 'num' || node.type === 'var' || node.type === 'const' || node.type === 'func') return 10;
+    if (node.type === 'neg') return 4;
+    if (node.type === 'bin') {
+      if (node.op === '+' || node.op === '-') return 2;
+      if (node.op === '*' || node.op === '/') return 5;
+      if (node.op === '^') return 8;
+    }
+    return 10;
+  }
+
+  function fmtNum(v) {
+    return String(roundClean(v)).replace('.', '{,}');
+  }
+
+  function toLatex(node) {
+    if (node.type === 'num') return fmtNum(node.val);
+    if (node.type === 'var') return 'x';
+    if (node.type === 'const') return node.val === 'pi' ? '\\pi' : 'e';
+
+    if (node.type === 'neg') {
+      let inner = toLatex(node.arg);
+      if (node.arg.type === 'bin' && (node.arg.op === '+' || node.arg.op === '-')) {
+        return '-\\left(' + inner + '\\right)';
+      }
+      return '-' + inner;
+    }
+
+    if (node.type === 'func') {
+      let nm = node.name;
+      if (nm === 'sqrt') return '\\sqrt{' + toLatex(node.args[0]) + '}';
+      if (nm === 'raiz') return '\\sqrt[' + toLatex(node.args[0]) + ']{' + toLatex(node.args[1]) + '}';
+      if (nm === 'log') {
+        let baseTex = toLatex(node.args[0]);
+        let argTex = toLatex(node.args[1]);
+        let needsP = (node.args[1].type === 'bin' || node.args[1].type === 'neg');
+        return '\\log_{' + baseTex + '}' + (needsP ? '\\left(' + argTex + '\\right)' : ' ' + argTex);
+      }
+      let arg = node.args[0];
+      let argTex = toLatex(arg);
+      let wrap = (arg.type === 'bin' || arg.type === 'neg');
+      let argStr = wrap ? '\\left(' + argTex + '\\right)' : ' ' + argTex;
+      if (nm === 'ln') return '\\ln' + argStr;
+      if (nm === 'cos') return '\\cos' + argStr;
+      return '\\operatorname{' + nm + '}' + argStr;
+    }
+
+    if (node.type === 'bin') {
+      let l = node.left, r = node.right;
+      if (node.op === '+') return toLatex(l) + ' + ' + toLatex(r);
+      if (node.op === '-') {
+        let rTex = toLatex(r);
+        if (r.type === 'bin' && (r.op === '+' || r.op === '-')) rTex = '\\left(' + rTex + '\\right)';
+        return toLatex(l) + ' - ' + rTex;
+      }
+      if (node.op === '/') {
+        return '\\dfrac{' + toLatex(l) + '}{' + toLatex(r) + '}';
+      }
+      if (node.op === '^') {
+        // cos^2(x)
+        if (l.type === 'func' && (l.name === 'cos' || l.name === 'sen' || l.name === 'tg')) {
+          let fnTex = l.name === 'cos' ? '\\cos' : '\\operatorname{' + l.name + '}';
+          let arg = l.args[0];
+          let argTex = (arg.type === 'bin' || arg.type === 'neg') ? '\\left(' + toLatex(arg) + '\\right)' : ' ' + toLatex(arg);
+          return fnTex + '^{' + toLatex(r) + '}' + argTex;
+        }
+        let lTex = toLatex(l);
+        if (l.type === 'bin' || l.type === 'neg' || (l.type === 'num' && l.val < 0)) {
+          lTex = '\\left(' + lTex + '\\right)';
+        }
+        return lTex + '^{' + toLatex(r) + '}';
+      }
+      if (node.op === '*') {
+        let lTex = toLatex(l), rTex = toLatex(r);
+        if (prec(l) < 5) lTex = '\\left(' + lTex + '\\right)';
+        if (prec(r) < 5) rTex = '\\left(' + rTex + '\\right)';
+        let omitDot = (l.type === 'num' && (r.type === 'var' || r.type === 'func' || r.type === 'const' || (r.type === 'bin' && r.op === '^' && r.left.type === 'var')));
+        return omitDot ? (lTex + rTex) : (lTex + ' \\cdot ' + rTex);
+      }
+    }
+    return '';
+  }
+
+  /* ===== 7. EVALUADOR NUMÉRICO PARA x0 ===== */
+  function evalAst(node, xVal) {
+    if (node.type === 'num') return node.val;
+    if (node.type === 'var') return xVal;
+    if (node.type === 'const') return node.val === 'pi' ? Math.PI : Math.E;
+    if (node.type === 'neg') return -evalAst(node.arg, xVal);
+    if (node.type === 'bin') {
+      let a = evalAst(node.left, xVal), b = evalAst(node.right, xVal);
+      if (node.op === '+') return a + b;
+      if (node.op === '-') return a - b;
+      if (node.op === '*') return a * b;
+      if (node.op === '/') return a / b;
+      if (node.op === '^') return Math.pow(a, b);
+    }
+    if (node.type === 'func') {
+      let nm = node.name;
+      if (nm === 'sqrt') return Math.sqrt(evalAst(node.args[0], xVal));
+      if (nm === 'raiz') return Math.pow(evalAst(node.args[1], xVal), 1 / evalAst(node.args[0], xVal));
+      if (nm === 'ln') return Math.log(evalAst(node.args[0], xVal));
+      if (nm === 'log') return Math.log(evalAst(node.args[1], xVal)) / Math.log(evalAst(node.args[0], xVal));
+      if (nm === 'sen') return Math.sin(evalAst(node.args[0], xVal));
+      if (nm === 'cos') return Math.cos(evalAst(node.args[0], xVal));
+      if (nm === 'tg') return Math.tan(evalAst(node.args[0], xVal));
+      if (nm === 'arcsen') return Math.asin(evalAst(node.args[0], xVal));
+      if (nm === 'arcos') return Math.acos(evalAst(node.args[0], xVal));
+      if (nm === 'arctg') return Math.atan(evalAst(node.args[0], xVal));
+    }
+    return NaN;
+  }
+
+  function renderMath(el) {
+    if (typeof MathJax !== 'undefined') {
+      if (MathJax.typesetPromise) MathJax.typesetPromise([el]);
+      else if (MathJax.Hub) MathJax.Hub.Queue(['Typeset', MathJax.Hub, el]);
+    }
+  }
+
+  /* ===== 8. CONTROLADOR DE INTERFAZ ===== */
+  function calculate() {
+    let exprEl = document.getElementById('cd1-expr');
+    let x0El = document.getElementById('cd1-x0');
+    let errBox = document.getElementById('cd1-error');
+    let resBox = document.getElementById('cd1-result');
+    let evalWrap = document.getElementById('cd1-eval-wrap');
+
+    errBox.style.display = 'none';
+    resBox.style.display = 'none';
+    evalWrap.style.display = 'none';
+
+    let raw = exprEl.value.trim();
+    if (!raw) {
+      errBox.textContent = 'Escribe una función para calcular su derivada.';
+      errBox.style.display = 'block';
+      return;
+    }
+
+    try {
+      let tokens = tokenize(raw);
+      let ast = parse(tokens);
+      let dAst = simplify(diff(ast));
+
+      document.getElementById('cd1-out-fx').innerHTML = '\\[ f(x) = ' + toLatex(ast) + ' \\]';
+      document.getElementById('cd1-out-dfx').innerHTML = '\\[ f\'(x) = ' + toLatex(dAst) + ' \\]';
+
+      let x0Raw = x0El.value.trim().replace(',', '.');
+      if (x0Raw !== '') {
+        let x0 = parseFloat(x0Raw);
+        if (isNaN(x0)) throw new Error('El valor de x0 no es un número válido.');
+        let val = evalAst(dAst, x0);
+        let x0Str = fmtNum(x0);
+        if (!isFinite(val) || isNaN(val)) {
+          document.getElementById('cd1-out-eval').innerHTML = '\\[ f\'(' + x0Str + ') \\text{ no existe en } \\mathbb{R} \\]';
+        } else {
+          let valRounded = Math.round(val * 10000) / 10000;
+          document.getElementById('cd1-out-eval').innerHTML = '\\[ f\'(' + x0Str + ') \\approx ' + fmtNum(valRounded) + ' \\]';
+        }
+        evalWrap.style.display = 'block';
+      }
+
+      resBox.style.display = 'block';
+      renderMath(resBox);
+    } catch (e) {
+      errBox.textContent = 'Revisa la expresión: ' + e.message;
+      errBox.style.display = 'block';
+    }
+  }
+
+  function insertAtCursor(text) {
+    let inp = document.getElementById('cd1-expr');
+    if (!inp) return;
+    let start = inp.selectionStart || inp.value.length;
+    let end = inp.selectionEnd || inp.value.length;
+    inp.value = inp.value.slice(0, start) + text + inp.value.slice(end);
+    inp.focus();
+    let newPos = start + text.length;
+    inp.setSelectionRange(newPos, newPos);
+  }
+
+  function init() {
+    let btnCalc = document.getElementById('cd1-btn-calc');
+    let btnClear = document.getElementById('cd1-btn-clear');
+    let inpExpr = document.getElementById('cd1-expr');
+    let inpX0 = document.getElementById('cd1-x0');
+    let keypad = document.getElementById('cd1-keypad');
+    let examples = document.getElementById('cd1-examples');
+
+    if (btnCalc) btnCalc.addEventListener('click', calculate);
+    if (btnClear) {
+      btnClear.addEventListener('click', function() {
+        inpExpr.value = '';
+        inpX0.value = '';
+        document.getElementById('cd1-error').style.display = 'none';
+        document.getElementById('cd1-result').style.display = 'none';
+        inpExpr.focus();
+      });
+    }
+    if (inpExpr) {
+      inpExpr.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') calculate();
+      });
+    }
+    if (inpX0) {
+      inpX0.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') calculate();
+      });
+    }
+    if (keypad) {
+      keypad.addEventListener('click', function(e) {
+        let key = e.target.closest('.cd1-key');
+        if (key && key.dataset.ins) insertAtCursor(key.dataset.ins);
+      });
+    }
+    if (examples) {
+      examples.addEventListener('click', function(e) {
+        let chip = e.target.closest('.cd1-chip');
+        if (chip && chip.dataset.ex) {
+          inpExpr.value = chip.dataset.ex;
+          calculate();
+        }
+      });
+    }
+  }
+
+  setTimeout(init, 150);
+})();
+</script>
+</p>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/21-interpretacion-geometrica-de-la-derivada.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/23-algebra-de-derivadas.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"><div id="siteUserFooter"> <div><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+   return;
+    }
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+   'position': 'absolute',
+   'top': '5px',
+   'right': '10px',
+   'z-index': '1000',
+   'background': 'none',
+   'border': 'none',
+   'color': 'black',
+   'fontSize': '1.5rem',
+   'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+   var currentlyHidden = $headerBar.css('display') === 'none';
+   
+   if (currentlyHidden) {
+  $headerBar.show();
+  $pageTitle.show();
+  $siteNav.show();
+  $headerOptions.show();
+  $pageCounter.show(); // Mostrar el contador de páginas
+  $body.removeClass('no-nav').css('padding-top', '');
+  $content.css('max-width', ''); // Restaurar el ancho original
+  $body.css('max-width', ''); // Restaurar el ancho original
+  $content.css('width', ''); // Restaurar el ancho original
+  $toggleButton.text("▲");
+  $toggleButton.attr('title', "Maximizar área de lectura");
+  localStorage.setItem('headerHidden', false);
+   } else {
+  $headerBar.hide();
+  $pageTitle.hide();
+  $siteNav.hide();
+  $headerOptions.hide();
+  $pageCounter.hide(); // Esconder el contador de páginas
+  $body.addClass('no-nav').css('padding-top', '10px');
+  
+  // Solo aplicar max-width si no es 0%
+  if (newMaxWidth !== '0%') {
+ $content.css('max-width', newMaxWidth); // Expandir el contenido
+ $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+ $content.css('width', newMaxWidth); // Expandir el contenido
+  }
+  
+  $toggleButton.text("▼");
+  $toggleButton.attr('title', "Restaurar área de lectura");
+  localStorage.setItem('headerHidden', true);
+   }
+    }
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+   $headerBar.hide();
+   $pageTitle.hide();
+   $siteNav.hide();
+   $headerOptions.hide();
+   $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+   $body.addClass('no-nav').css('padding-top', '10px');
+   
+   // Solo aplicar max-width si no es 0%
+   if (newMaxWidth !== '0%') {
+  $content.css('max-width', newMaxWidth); // Expandir el contenido
+  $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+  $content.css('width', newMaxWidth); // Expandir el contenido
+   }
+   
+   $toggleButton.text("▼");
+   $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+   $headerBar.show();
+   $pageTitle.show();
+   $siteNav.show();
+   $headerOptions.show();
+   $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+   $body.removeClass('no-nav').css('padding-top', '');
+   $content.css('max-width', ''); // Restaurar el ancho original
+   $body.css('max-width', ''); // Restaurar el ancho original
+   $content.css('width', ''); // Restaurar el ancho original
+   $toggleButton.text("▲");
+   $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div>
+</div></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

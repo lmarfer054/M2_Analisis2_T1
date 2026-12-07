@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx5upauj-v21hw0dss">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>1.3. Derivabilidad de una función | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../libs/exe_lightbox/exe_lightbox.js"> </script>
+<link rel="stylesheet" href="../libs/exe_lightbox/exe_lightbox.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx5upauj-v21hw0dss" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</a>
+</li>
+<li class="current-page-parent"> <a href="../html/1-introduccion-a-las-derivadas.html" class="daddy">1. Introducción a las derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/11-tasa-de-variacion-media-y-tasa-de-variacion-ins.html" class="no-ch">1.1. Tasa de variación media y tasa de variación instantánea</a>
+</li>
+<li> <a href="../html/12-concepto-de-derivada.html" class="no-ch">1.2. Concepto de derivada</a>
+</li>
+<li class="active"> <a href="../html/13-derivabilidad-de-una-funcion.html" class="active no-ch">1.3. Derivabilidad de una función</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-interpretacion-y-calculo-de-derivadas.html" class="daddy">2. Interpretación y cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/21-interpretacion-geometrica-de-la-derivada.html" class="no-ch">2.1. Interpretación geométrica de la derivada</a>
+</li>
+<li> <a href="../html/22-funcion-derivada-reglas-de-derivacion.html" class="no-ch">2.2. Función derivada. Reglas de derivación</a>
+</li>
+<li> <a href="../html/23-algebra-de-derivadas.html" class="no-ch">2.3. Álgebra de derivadas</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-especial-selectividad.html" class="no-ch">3. Especial Selectividad</a>
+</li>
+<li> <a href="../html/suplemento-calculo-de-derivadas.html" class="daddy">Suplemento: cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/derivadas-inmediatas.html" class="no-ch">Derivadas inmediatas</a>
+</li>
+<li> <a href="../html/operaciones-con-derivadas.html" class="no-ch">Operaciones con derivadas</a>
+</li>
+<li> <a href="../html/derivadas-compuestas-regla-de-la-cadena.html" class="no-ch">Derivadas compuestas. Regla de la cadena</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx5upauj-v21hw0dss" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivada. Interpretación geométrica. Cálculo de derivadas</p></div>
+<div class="page-header"><h1 class="page-title">1.3. Derivabilidad de una función</h1></div>
+</header><div id="page-content-page-mx5upauj-v21hw0dss" class="page-content">
+<article id="block-mx5upaul-chmzhd9c9" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Función derivable.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaul-g4y2edgq1" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaul-g4y2edgq1&quot;}">
+<div class="exe-text-template">
+    <p>La derivada de una función en un punto lleva a otro concepto que es el de derivabilidad.</p>
+<table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p style="text-align: justify;">Si tenemos un función \(f(x)\)  diremos que es <span style="color: #007932;"><strong>derivable</strong> </span><strong><span style="color: #007932;">en un punto</span> </strong>\(x=a\)  si existe la derivada de la función en ese punto.</p>
+<p style="text-align: justify;">Es más, diremos que la función es <span style="color: #007932;"><strong>derivable en un intervalo</strong></span> \([a,b]\) si es derivable en todos los puntos interiores de ese intervalo y, además, a la derecha de \(a\) y a la izquierda de \(b\).</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>Diremos que vamos a estudiar la derivabilidad de una función cuando vamos a calcular todos los valores en los que la función es derivable.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx5wmty2-kyu5r6qke" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796202571033-u98dkf1ko" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796202571033-u98dkf1ko&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+<div style="flex: 1 1 320px;">
+<p style="margin-top: 0px; text-align: justify;">La agencia espacial europea le ha presentado a la empresa de Ángela y Andrés un prototipo de cohete que desean fabricar. Les han pedido que estudien el rozamiento que el cohete puede tener con el aire en el momento de entrar en la atmósfera terrestre. La agencia espacial sabe que en ese momento crítico es cuando el morro del cohete va a soportar más presión.</p>
+<p style="margin-bottom: 0px; text-align: justify;">Andrés y Ángela, que ya han realizado varios estudios de este tipo, saben que ese rozamiento va a depender de la derivabilidad en cada uno de los puntos de la función que describe el perfil del morro del cohete. Han estudiado este perfil y saben que se ajusta perfectamente a la función \(f(x) = 4x^2 + 3\), por lo que, para comenzar su estudio deben investigar la derivabilidad de esta función y ver los puntos en los que no es derivable. Ayúdales a realizar este estudio.</p>
+</div>
+<div style="flex: 0 0 240px; margin: 0 auto; text-align: center;"><img src="../content/resources/cohete.jpg" alt="Prototipo de cohete espacial" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; background-color: #000000;" /></div>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Estudio de la derivabilidad de \(f(x) = 4x^2 + 3\)</h4>
+<p>La función que describe el perfil del morro del cohete es \(f(x) = 4x^2 + 3\), una <strong>función polinómica</strong> de segundo grado. Por propiedad general, todas las funciones polinómicas son continuas y derivables en todo \(\mathds{R}\).</p>
+<p>Podemos demostrarlo formalmente comprobando que existe la derivada \(f'(a)\) para cualquier número real \(a \in \mathds{R}\) mediante la definición:</p>
+<p style="text-align: center; margin: 10px 0;">\[ f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} \]</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Calculamos \(\boldsymbol{f(a)}\) y \(\boldsymbol{f(a + h)}\)</strong></p>
+<p style="text-align: center;">\[ f(a) = 4a^2 + 3 \]</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f(a + h) = 4(a + h)^2 + 3 = 4(a^2 + 2ah + h^2) + 3 = 4a^2 + 8ah + 4h^2 + 3 \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Sustituimos en el límite y simplificamos</strong></p>
+<p style="text-align: center;">\[ f'(a) = \lim_{h \to 0} \frac{(4a^2 + 8ah + 4h^2 + 3) - (4a^2 + 3)}{h} = \lim_{h \to 0} \frac{8ah + 4h^2}{h} \]</p>
+<p>Sacamos factor común \(h\) en el numerador y simplificamos:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(a) = \lim_{h \to 0} \frac{\cancel{h}(8a + 4h)}{\cancel{h}} = \lim_{h \to 0} (8a + 4h) = \boldsymbol{8a} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Interpretación del resultado</strong></p>
+<ul style="margin-bottom: 0;">
+<li>
+<p>El límite existe y es finito (\(f'(a) = 8a \in \mathds{R}\)) para <strong>cualquier valor de \(a \in \mathds{R}\)</strong>.</p>
+</li>
+<li>
+<p>Al ser una parábola suave sin saltos, ni puntos angulosos, ni tangentes verticales, <strong>no existe ningún punto donde la función no sea derivable</strong>.</p>
+</li>
+</ul>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong> La función \(f(x) = 4x^2 + 3\) es <strong>derivable en todo \(\boldsymbol{\mathds{R}}\)</strong> (con derivada \(f'(x) = 8x\)), por lo que <strong>no hay ningún punto en el que no sea derivable</strong>.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaul-fzl9h4njw" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_objetivos.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Propiedad. Importante.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaul-th1vqd39e" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaul-th1vqd39e&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100%; height: 23px; background-color: #BFEDD2;">
+<tbody>
+<tr style="height: 23px;">
+<td style="width: 100%; height: 23px;">
+<p>Si una función \(f(x)\) es derivable en un punto \(x=a\), entonces la función es continua en ese punto también.</p>
+<p style="text-align: center;"><span style="color: #007932; font-size: 14pt;"><strong>Derivable ⇒ Continua</strong></span></p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Esta propiedad tiene una sencilla demostración que puedes observar haciendo click <a title="Demostración" class="exe-dialog-link" rel="lightbox" href="#te8bb10bd-1dc5-8606-af47-05555b994108" id="linke8bb10bd-1dc5-8606-af47-05555b994108">aquí.</a></p>
+<div id="te8bb10bd-1dc5-8606-af47-05555b994108" class="exe-dialog-text js-hidden">
+<p>\[f(x) - f(a) = f(x) - f(a\] \[f(x) - f(a) = \frac{(f(x) - f(a))(x - a)}{(x - a)}\] \[f(x) = \frac{(f(x) - f(a))(x - a)}{(x - a)} + f(a)\] \[\lim_{x \to a} f(x) = \lim_{x \to a} \frac{(f(x) - f(a))}{(x - a)} \lim_{x \to a} (x - a) + \lim_{x \to a} f(a)=\] \[=f'(a) \lim_{x \to a} (x - a) + \lim_{x \to a} f(a) = f'(a) \cdot 0 + f(a) = f(a)\] \[\lim_{x \to a} f(x)= f(a)\] QED</p>
+</div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5wxhhg-8vygjlbam" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796203068099-b0mu03rua" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796203068099-b0mu03rua&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Estudia la continuidad y la derivabilidad de la siguiente función en el punto \(\boldsymbol{x = 0}\):</p>
+<p style="text-align: center; margin: 12px 0 4px 0;">\[f(x) = \begin{cases} x + 1 &amp; \text{si } x \leq 0 \\ x^2 + 1 &amp; \text{si } x &gt; 0 \end{cases}\]</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Estudio de la continuidad en \(x = 0\)</h4>
+<p>Comprobamos si se cumplen las condiciones de continuidad en el punto de cambio de rama \(x = 0\):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<ul style="margin-top: 0; margin-bottom: 6px;">
+<li>
+<p><strong>Valor de la función:</strong> \(f(0) = 0 + 1 = 1\)</p>
+</li>
+<li>
+<p><strong>Límite por la izquierda:</strong> \(\displaystyle \lim_{x \to 0^-} f(x) = \lim_{x \to 0^-} (x + 1) = 0 + 1 = 1\)</p>
+</li>
+<li>
+<p><strong>Límite por la derecha:</strong> \(\displaystyle \lim_{x \to 0^+} f(x) = \lim_{x \to 0^+} (x^2 + 1) = 0^2 + 1 = 1\)</p>
+</li>
+</ul>
+<p style="margin-bottom: 0;">Como \(\displaystyle \lim_{x \to 0^-} f(x) = \lim_{x \to 0^+} f(x) = f(0) = 1\), la función <strong>es continua en \(x = 0\)</strong>.</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Estudio de la derivabilidad en \(x = 0\) (mediante la definición)</h4>
+<p>Como la función es continua en \(x = 0\), estudiamos si existe la derivada \(f'(0)\) aplicando su definición como límite:</p>
+<p style="text-align: center; margin: 10px 0;">\[ f'(0) = \lim_{h \to 0} \frac{f(0 + h) - f(0)}{h} = \lim_{h \to 0} \frac{f(h) - 1}{h} \]</p>
+<p>Dado que la expresión de \(f(x)\) cambia en \(x = 0\), debemos calcular las <strong>derivadas laterales</strong> por separado:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Derivada lateral por la izquierda (\(\boldsymbol{h \to 0^-}\))</strong></p>
+<p>Si \(h \to 0^-\), entonces \(h &lt; 0\), por lo que utilizamos la primera rama \(f(h) = h + 1\):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(0^-) = \lim_{h \to 0^-} \frac{f(0 + h) - f(0)}{h} = \lim_{h \to 0^-} \frac{(h + 1) - 1}{h} = \lim_{h \to 0^-} \frac{\cancel{h}}{\cancel{h}} = \lim_{h \to 0^-} 1 = \boldsymbol{1} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Derivada lateral por la derecha (\(\boldsymbol{h \to 0^+}\))</strong></p>
+<p>Si \(h \to 0^+\), entonces \(h &gt; 0\), por lo que utilizamos la segunda rama \(f(h) = h^2 + 1\):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(0^+) = \lim_{h \to 0^+} \frac{f(0 + h) - f(0)}{h} = \lim_{h \to 0^+} \frac{(h^2 + 1) - 1}{h} = \lim_{h \to 0^+} \frac{h^{\cancel{2}}}{\cancel{h}} = \lim_{h \to 0^+} h = \boldsymbol{0} \]</p>
+</div>
+<p>Como las derivadas laterales no coinciden (\(f'(0^-) = 1 \neq 0 = f'(0^+)\)), no existe el límite que define a \(f'(0)\) y, por tanto, <strong>la función no es derivable en \(x = 0\)</strong> (presenta un <em>punto anguloso</em> en \((0, 1)\)).</p>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 380 230" style="max-width: 380px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueDeriv0Def" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 190, 180; sx=60, sy=35) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="70" y1="16" x2="70" y2="218"></line> <line x1="130" y1="16" x2="130" y2="218"></line> <line x1="250" y1="16" x2="250" y2="218"></line> <line x1="310" y1="16" x2="310" y2="218"></line> <line x1="25" y1="145" x2="355" y2="145"></line> <line x1="25" y1="110" x2="355" y2="110"></line> <line x1="25" y1="75" x2="355" y2="75"></line> <line x1="25" y1="40" x2="355" y2="40"></line> </g> <!-- Ejes coordenados --> <line x1="22" y1="180" x2="358" y2="180" stroke="#455a64" stroke-width="1.3" marker-end="url(#arrowBlueDeriv0Def)"></line> <text x="362" y="184" font-size="11.5" font-weight="bold" fill="#37474f">X</text> <line x1="190" y1="222" x2="190" y2="12" stroke="#455a64" stroke-width="1.3" marker-end="url(#arrowBlueDeriv0Def)"></line> <text x="196" y="18" font-size="11.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="70" y1="177" x2="70" y2="183" stroke="#455a64"></line><text x="70" y="195">−2</text> <line x1="130" y1="177" x2="130" y2="183" stroke="#455a64"></line><text x="130" y="195">−1</text> <line x1="250" y1="177" x2="250" y2="183" stroke="#455a64"></line><text x="250" y="195">1</text> <line x1="310" y1="177" x2="310" y2="183" stroke="#455a64"></line><text x="310" y="195">2</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="187" y1="145" x2="193" y2="145" stroke="#1565c0"></line><text x="182" y="142" font-weight="bold" fill="#1565c0">1</text> <line x1="187" y1="110" x2="193" y2="110" stroke="#455a64"></line><text x="182" y="113">2</text> <line x1="187" y1="75" x2="193" y2="75" stroke="#455a64"></line><text x="182" y="78">3</text> <line x1="187" y1="40" x2="193" y2="40" stroke="#455a64"></line><text x="182" y="43">4</text> </g> <!-- Semitangentes en (0, 1) --> <line x1="190" y1="145" x2="256" y2="106.5" stroke="#d84315" stroke-width="1.5" stroke-dasharray="5,3"></line> <text x="206" y="102" font-size="10" font-weight="bold" fill="#d84315">m⁻ = 1</text> <line x1="190" y1="145" x2="275" y2="145" stroke="#d84315" stroke-width="1.5" stroke-dasharray="5,3"></line> <text x="280" y="149" font-size="10" font-weight="bold" fill="#d84315">m⁺ = 0</text> <!-- Rama izquierda: y = x + 1 para x <= 0 --> <line x1="70" y1="215" x2="190" y2="145" stroke="#1565c0" stroke-width="2.6"></line> <text x="64" y="164" font-size="11" font-weight="bold" fill="#1565c0">y = x + 1</text> <!-- Rama derecha: y = x^2 + 1 para x > 0 --> <path d="M 190,145 Q 244,145 298,31.6" fill="none" stroke="#0288d1" stroke-width="2.6"></path> <text x="292" y="72" font-size="11" font-weight="bold" fill="#0288d1">y = x² + 1</text> <!-- Punto anguloso (0, 1) --> <circle cx="190" cy="145" r="4.8" fill="#d84315"></circle> <text x="176" y="130" font-size="10.5" font-weight="bold" fill="#0d47a1" text-anchor="end">Punto anguloso (0, 1)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión final:</strong> La función <strong>es continua en \(\boldsymbol{x = 0}\)</strong>, pero <strong>no es derivable en \(\boldsymbol{x = 0}\)</strong> porque sus derivadas laterales son distintas (\(f'(0^-) = 1 \neq 0 = f'(0^+)\)).</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5x9f8h-hncdt25ze" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796203625056-3r2l4x2j1" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796203625056-3r2l4x2j1&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Si tenemos la función:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} x^2 + bx + c &amp; \text{si } x &lt; 2 \\ x &amp; \text{si } x \geq 2 \end{cases}\]</p>
+<p>Calcula los valores de \(\boldsymbol{b}\) y de \(\boldsymbol{c}\) para que la función sea derivable en \(\boldsymbol{x = 2}\).</p>
+<p style="margin-bottom: 0; font-size: 0.94em; color: #455a64;"><em>Ayuda: debes imponer las condiciones para que la función sea continua y derivable y te saldrá un sistema de dos ecuaciones con las incógnitas \(b\) y \(c\).</em></p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Condición de continuidad en \(x = 2\)</h4>
+<p>Para que \(f(x)\) sea derivable en \(x = 2\), primero debe ser <strong>continua</strong> en ese punto. Calculamos el valor de la función y los límites laterales:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<ul style="margin-top: 0; margin-bottom: 8px;">
+<li>
+<p><strong>Valor de la función:</strong> \(f(2) = 2\)</p>
+</li>
+<li>
+<p><strong>Límite por la izquierda:</strong> \(\displaystyle \lim_{x \to 2^-} f(x) = \lim_{x \to 2^-} (x^2 + bx + c) = 2^2 + 2b + c = 4 + 2b + c\)</p>
+</li>
+<li>
+<p><strong>Límite por la derecha:</strong> \(\displaystyle \lim_{x \to 2^+} f(x) = \lim_{x \to 2^+} x = 2\)</p>
+</li>
+</ul>
+<p style="margin-bottom: 0;">Igualando ambos límites laterales con \(f(2)\), obtenemos la <strong>primera ecuación</strong>:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ 4 + 2b + c = 2 \implies \boldsymbol{2b + c = -2} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Condición de derivabilidad en \(x = 2\) (mediante la definición)</h4>
+<p>Aplicamos la definición de derivada como límite en \(x = 2\) (sabiendo que \(f(2) = 2\)):</p>
+<p style="text-align: center; margin: 10px 0;">\[ f'(2) = \lim_{h \to 0} \frac{f(2 + h) - f(2)}{h} = \lim_{h \to 0} \frac{f(2 + h) - 2}{h} \]</p>
+<p>Como la expresión de \(f(x)\) cambia en \(x = 2\), calculamos las <strong>derivadas laterales</strong> por separado:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Derivada lateral por la derecha (\(\boldsymbol{h \to 0^+}\))</strong></p>
+<p>Si \(h \to 0^+\), entonces \(2 + h &gt; 2\), por lo que usamos la segunda rama \(f(x) = x\):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(2^+) = \lim_{h \to 0^+} \frac{(2 + h) - 2}{h} = \lim_{h \to 0^+} \frac{\cancel{h}}{\cancel{h}} = \lim_{h \to 0^+} 1 = \boldsymbol{1} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Derivada lateral por la izquierda (\(\boldsymbol{h \to 0^-}\))</strong></p>
+<p>Si \(h \to 0^-\), entonces \(2 + h &lt; 2\), por lo que usamos la primera rama \(f(x) = x^2 + bx + c\):</p>
+<p style="text-align: center;">\[ f'(2^-) = \lim_{h \to 0^-} \frac{(2 + h)^2 + b(2 + h) + c - 2}{h} = \lim_{h \to 0^-} \frac{4 + 4h + h^2 + 2b + bh + c - 2}{h} \]</p>
+<p>Agrupamos los términos y usamos la condición de continuidad (\(4 + 2b + c = 2 \implies 4 + 2b + c - 2 = 0\)):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(2^-) = \lim_{h \to 0^-} \frac{h^2 + (4 + b)h + \overbrace{(4 + 2b + c - 2)}^{0}}{h} = \lim_{h \to 0^-} \frac{\cancel{h}(h + 4 + b)}{\cancel{h}} = \lim_{h \to 0^-} (h + 4 + b) = \boldsymbol{4 + b} \]</p>
+</div>
+<p>Para que exista \(f'(2)\), ambas derivadas laterales deben ser iguales, lo que nos da la <strong>segunda ecuación</strong>:</p>
+<p style="text-align: center; margin: 10px 0;">\[ f'(2^-) = f'(2^+) \implies 4 + b = 1 \]</p>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Resolución del sistema</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin-top: 4px;">\[ \begin{cases} 2b + c = -2 \\ 4 + b = 1 \end{cases} \]</p>
+<p>De la segunda ecuación despejamos directamente \(b\):</p>
+<p style="text-align: center;">\[ b = 1 - 4 \implies \boldsymbol{b = -3} \]</p>
+<p>Sustituimos \(b = -3\) en la primera ecuación para hallar \(c\):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ 2(-3) + c = -2 \implies -6 + c = -2 \implies c = -2 + 6 \implies \boldsymbol{c = 4} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución final:</strong> La función es derivable en \(x = 2\) para <strong>\(\boldsymbol{b = -3}\)</strong> y <strong>\(\boldsymbol{c = 4}\)</strong>.</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/12-concepto-de-derivada.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/2-interpretacion-y-calculo-de-derivadas.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"><div id="siteUserFooter"> <div><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+   return;
+    }
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+   'position': 'absolute',
+   'top': '5px',
+   'right': '10px',
+   'z-index': '1000',
+   'background': 'none',
+   'border': 'none',
+   'color': 'black',
+   'fontSize': '1.5rem',
+   'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+   var currentlyHidden = $headerBar.css('display') === 'none';
+   
+   if (currentlyHidden) {
+  $headerBar.show();
+  $pageTitle.show();
+  $siteNav.show();
+  $headerOptions.show();
+  $pageCounter.show(); // Mostrar el contador de páginas
+  $body.removeClass('no-nav').css('padding-top', '');
+  $content.css('max-width', ''); // Restaurar el ancho original
+  $body.css('max-width', ''); // Restaurar el ancho original
+  $content.css('width', ''); // Restaurar el ancho original
+  $toggleButton.text("▲");
+  $toggleButton.attr('title', "Maximizar área de lectura");
+  localStorage.setItem('headerHidden', false);
+   } else {
+  $headerBar.hide();
+  $pageTitle.hide();
+  $siteNav.hide();
+  $headerOptions.hide();
+  $pageCounter.hide(); // Esconder el contador de páginas
+  $body.addClass('no-nav').css('padding-top', '10px');
+  
+  // Solo aplicar max-width si no es 0%
+  if (newMaxWidth !== '0%') {
+ $content.css('max-width', newMaxWidth); // Expandir el contenido
+ $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+ $content.css('width', newMaxWidth); // Expandir el contenido
+  }
+  
+  $toggleButton.text("▼");
+  $toggleButton.attr('title', "Restaurar área de lectura");
+  localStorage.setItem('headerHidden', true);
+   }
+    }
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+   $headerBar.hide();
+   $pageTitle.hide();
+   $siteNav.hide();
+   $headerOptions.hide();
+   $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+   $body.addClass('no-nav').css('padding-top', '10px');
+   
+   // Solo aplicar max-width si no es 0%
+   if (newMaxWidth !== '0%') {
+  $content.css('max-width', newMaxWidth); // Expandir el contenido
+  $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+  $content.css('width', newMaxWidth); // Expandir el contenido
+   }
+   
+   $toggleButton.text("▼");
+   $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+   $headerBar.show();
+   $pageTitle.show();
+   $siteNav.show();
+   $headerOptions.show();
+   $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+   $body.removeClass('no-nav').css('padding-top', '');
+   $content.css('max-width', ''); // Restaurar el ancho original
+   $body.css('max-width', ''); // Restaurar el ancho original
+   $content.css('width', ''); // Restaurar el ancho original
+   $toggleButton.text("▲");
+   $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div>
+</div></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

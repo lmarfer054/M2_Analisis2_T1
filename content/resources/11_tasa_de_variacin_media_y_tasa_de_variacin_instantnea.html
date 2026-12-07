@@ -1,0 +1,293 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>1.1. Tasa de variación media y tasa de variación instantánea | MT2 - Tema 4.1: Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta http-equiv="content-language" content="es" />
+<meta name="author" content="IEDA" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site exe-auto-math" id="exe-node-17"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<div id="header" ><div id="headerContent">MT2 - Tema 4.1: Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</div></div>
+<div id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</a></li>
+   <li class="current-page-parent"><a href="1_introduccin_a_las_derivadas.html" class="current-page-parent daddy">1. Introducción a las derivadas</a>
+   <ul>
+      <li id="active"><a href="11_tasa_de_variacin_media_y_tasa_de_variacin_instantnea.html" class="active no-ch">1.1. Tasa de variación media y tasa de variación instantánea</a></li>
+      <li><a href="12_concepto_de_derivada.html" class="no-ch">1.2. Concepto de derivada</a></li>
+      <li><a href="13_derivabilidad_de_una_funcin.html" class="no-ch">1.3. Derivabilidad de una función</a></li>
+   </ul>
+   </li>
+   <li><a href="2_interpretacin_y_clculo_de_derivadas.html" class="daddy">2. Interpretación y cálculo de derivadas</a>
+   <ul class="other-section">
+      <li><a href="21_interpretacin_geomtrica_de_la_derivada.html" class="no-ch">2.1. Interpretación geométrica de la derivada</a></li>
+      <li><a href="22_funcin_derivada_reglas_de_derivacin.html" class="no-ch">2.2. Función derivada. Reglas de derivación</a></li>
+      <li><a href="23_lgebra_de_derivadas.html" class="no-ch">2.3. Álgebra de derivadas</a></li>
+   </ul>
+   </li>
+   <li><a href="3_especial_selectividad.html" class="no-ch">3. Especial Selectividad</a></li>
+</ul>
+</div>
+<div id='topPagination'>
+<div class="pagination noprt">
+<a href="1_introduccin_a_las_derivadas.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="12_concepto_de_derivada.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="main-wrapper">
+<div id="main"><a name="main"></a>
+<div id="nodeDecoration"><h1 id="nodeTitle">1.1. Tasa de variación media y tasa de variación instantánea</h1></div>
+<div class="iDevice_wrapper FreeTextIdevice" id="id88">
+<div class="iDevice emphasis0">
+<div id="ta88_1" class="block iDevice_content">
+<table style="width: 400px; border: 1px solid #ffffff;" border="1" align="right">
+<tbody>
+<tr align="center">
+<td style="border: 1px solid #ffffff;"><img src="moto.jpg" height="243" width="162" /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #ffffff; text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p align="justify">¿Has visto alguna vez una carrera de motos? Todos parten de condiciones más o menos iguales. La velocidad de partida es cero, el lugar de partida es casi el mismo, el carburante utilizado es el mismo... y todos parten al mismo tiempo. Pero al final la llegada de cada uno no es la misma. Unos llegan antes que otros. ¿Qué ha pasado a lo largo de la carrera? Si hiciéramos una foto del desarrollo en un momento dado, obtendríamos algo parecido a lo que observamos en la imagen de la derecha. Al final de la carrera cuenta el resultado, la posición en la que se ha llegado. Pero esa posición es fruto de los distintos instantes que componen la carrera. Adelantamientos, aceleración, frenada en las curvas.... Con las funciones sucede algo parecido. Vamos a estudiarlo en profundidad fijándonos en un ejemplo.</p>
+<p></p>
+<p></p>
+<p>Consideramos la función: \(f(x) = 2x^2 + 5x - 3\).</p>
+<p>Si queremos estudiar la tasa de variación media de la función entre dos puntos \(a\) y \(b\), realizamos la operación:</p>
+<p><br />\[\text{TVM} = \dfrac{f(b) - f(a)}{b - a}\]</p>
+<p><br />La tasa de variación media de la función entre \(x=2\) y \(x=5\) sería:</p>
+<p><br />\[\dfrac{f(5) - f(2)}{5 - 2} = \dfrac{(2 \cdot 5^2 + 5 \cdot 5 - 3) - (2 \cdot 2^2 + 5 \cdot 2 - 3)}{5 - 2}\]</p>
+<p><br />Sustituyendo los valores:</p>
+<p><br />* \(f(5) = 2(25) + 25 - 3 = 50 + 25 - 3 = 72\)<br />* \(f(2) = 2(4) + 10 - 3 = 8 + 10 - 3 = 15\)</p>
+<p><br />\[\dfrac{f(5) - f(2)}{5 - 2} = \dfrac{72 - 15}{5 - 2} = \dfrac{57}{3} = 19\]</p>
+<p><br />Así, la Tasa de Variación Media entre \(x=2\) y \(x=5\) es <strong>19</strong></p>
+<p>Así, tenemos claro lo que sucede y cómo debemos actuar para calcular la tasa de variación media de la función entre dos puntos pero, <span style="font-size: 1.05em;">¿cómo calculamos la tasa de variación para un solo punto?.</span></p>
+<p>Queremos saber qué pasa en un instante dado, por ejemplo, en \(x=2\). </p>
+<p><br />Consideremos los siguientes puntos: \(a = 2\) y \(b = 2 + h\). La tasa de variación media entre estos dos puntos sería:</p>
+<p><br />\[\dfrac{f(2 + h) - f(2)}{(2 + h) - 2} = \dfrac{(2(2 + h)^2 + 5(2 + h) - 3) - (2 \cdot 2^2 + 5 \cdot 2 - 3)}{(2 + h) - 2}\]</p>
+<p><br />Desarrollamos el término \(f(2 + h)\) y restamos \(f(2)\):</p>
+<p><br />\[f(2+h) - f(2) = (2(4 + 4h + h^2) + 10 + 5h - 3) - (2 \cdot 4 + 10 - 3)\]</p>
+<p><br />\[f(2+h) - f(2) = (8 + 8h + 2h^2 + 10 + 5h - 3) - 15\]</p>
+<p><br />\[f(2+h) - f(2) = (2h^2 + 13h + 15) - 15 = 2h^2 + 13h\]</p>
+<p><br />Sustituimos la simplificación en la fórmula de la TVM:</p>
+<p><br />\[\dfrac{f(2 + h) - f(2)}{(2 + h) - 2} = \dfrac{2h^2 + 13h}{h} = \dfrac{h(2h + 13)}{h} = 2h + 13\]</p>
+<p><br />Si nos aproximamos con \(h\) a cero, nos acercaríamos a calcular la tasa de variación de la función en el punto \(x = 2\), o lo que es lo mismo, nos acercaríamos a calcular la Tasa de Variación Instantánea (TVI) en \(x=2\).</p>
+<p><br />Esta aproximación la hacemos con el límite:</p>
+<p><br />\[\text{TVI}(2) = \lim_{h \to 0} \frac{f(2 + h) - f(2)}{h} = \lim_{h \to 0} (2h + 13)\]</p>
+<p><br />Evaluando el límite cuando \(h\) tiende a \(0\):</p>
+<p><br />\[\lim_{h \to 0} (2h + 13) = 2(0) + 13 = 13\]</p>
+<p><br />Conclusión: La Tasa de Variación Instantánea de la función en \(x=2\) es <strong>13</strong>.</p>
+<p align="justify">Observa el recorrido que hemos hecho con el ejemplo y comprueba que coincide con la siguiente definición:</p>
+<p> </p>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper activityIdevice em_iDevice em_iDevice_activity" id="id89">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Definición. Tasas de variación.</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta89_22_2" class="block iDevice_content">
+<table border="0" style="width: 100%; background-color: #d4fada;" cellpadding="15">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si tenemos una función \(f(x)\) , la <b>tasa de variación media</b> de la función entre dos puntos \(a\) y \(b\) viene dada por:</p>
+<p> </p>
+<p>\[\text{TVM}(a,b) = \dfrac{f(b) - f(a)}{b - a}\]</p>
+<div style="text-align: center;"></div>
+<p> De la misma forma, la <b>tasa de variación instantánea</b> en un punto \(a\) viene dada por:</p>
+<p> \[\text{TVI}(a) = \lim\limits_{h \to 0}\dfrac{f(a+h) - f(a)}{h}\]</p>
+<div style="text-align: center;"></div>
+</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper ClozeIdevice em_iDevice em_iDevice_question" id="id90">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Actividad</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta90_21" class="block instructions iDevice_content">
+<p>Unos diseñadores informáticos han estado trabajando durante varios meses para poder acercar, a través de Internet, una visita a la Capilla Sixtina. <a href="http://www.vatican.va/various/cappelle/sistina_vr/index.html" target="_blank" rel="noopener">En el enlace siguiente</a> puedes observar el resultado obtenido. Como puedes comprobar, te puedes mover por toda la capilla para observar cada uno de los detalles que aparecen. El movimiento que se puede realizar en cada una de las direcciones lo han conseguido a través de una función plana que se aplica en la dirección en la que se mueve el ratón del ordenador, de forma que pueda seguir ofreciendo una perspectiva próxima a la realidad. La función utilizada es:</p>
+<p>\(f(x)=2x^2+6\)</p>
+<p>De esta función han realizado las siguientes anotaciones en su estudio:</p>
+</div>
+
+    <div class="activity" id="activity-90_22"><form name="cloze-form-90_22" action="#" class="activity-form cloze-activity-form"><div id="cloze90_22"><input type="hidden" name="clozeFlag90_22.strictMarking" id="clozeFlag90_22.strictMarking" value="false"/>
+<input type="hidden" name="clozeFlag90_22.checkCaps" id="clozeFlag90_22.checkCaps" value="false"/>
+<input type="hidden" name="clozeFlag90_22.instantMarking" id="clozeFlag90_22.instantMarking" value="false"/>
+<p>
+1.- La tasa de variación media entre los valores 1 y 3 es     <label for="clozeBlank90_22.0" class="sr-av">Rellenar huecos (1):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank90_22.0" style="width:1ch" /><span style="display:none" id="clozeAnswer90_22.0">JXUwMDYw
+</span>      .
+</p>
+<p>
+2.- La tasa de variación media entre los valores 4 y 8 es       <label for="clozeBlank90_22.1" class="sr-av">Rellenar huecos (2):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank90_22.1" style="width:2ch" /><span style="display:none" id="clozeAnswer90_22.1">JXUwMDZhJXUwMDA2
+</span>      .
+</p>
+<p>
+3.- La tasa de variación instantánea en el valor 3 es       <label for="clozeBlank90_22.2" class="sr-av">Rellenar huecos (3):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank90_22.2" style="width:2ch" /><span style="display:none" id="clozeAnswer90_22.2">JXUwMDY5JXUwMDAz
+</span>      .
+</p>
+<p>
+4.- La tasa de variación instantánea en el valor 5 es       <label for="clozeBlank90_22.3" class="sr-av">Rellenar huecos (4):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank90_22.3" style="width:2ch" /><span style="display:none" id="clozeAnswer90_22.3">JXUwMDZhJXUwMDAy
+</span>      .
+</p>
+<p>
+Ayúdales completando los valores.
+</p>
+<div class="block iDevice_buttons"><p><input class="button" type="submit" name="submit90_22" value="Enviar"  id="submit90_22" />
+<input type="button" name="restart90_22" value="Reiniciar" style="display:none" id="restart90_22" onclick="$exe.cloze.restart('90_22')" />
+ <input type="button" name="90_22showAnswersButton" value="Mostrar las respuestas" style="display:none" id="showAnswersButton90_22" onclick="$exe.cloze.fillInputs('90_22')" />
+<span class="js-hidden js-warning">Habilitar JavaScript</span></p></div><div id="clozeScore90_22"></div></div></form></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id='bottomPagination'>
+<div class="pagination noprt">
+<a href="1_introduccin_a_las_derivadas.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="12_concepto_de_derivada.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="siteFooter"><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+        return;
+    }
+
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+        'position': 'absolute',
+        'top': '5px',
+        'right': '10px',
+        'z-index': '1000',
+        'background': 'none',
+        'border': 'none',
+        'color': 'black',
+        'fontSize': '1.5rem',
+        'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+        var currentlyHidden = $headerBar.css('display') === 'none';
+        
+        if (currentlyHidden) {
+            $headerBar.show();
+            $pageTitle.show();
+            $siteNav.show();
+            $headerOptions.show();
+            $pageCounter.show(); // Mostrar el contador de páginas
+            $body.removeClass('no-nav').css('padding-top', '');
+            $content.css('max-width', ''); // Restaurar el ancho original
+            $body.css('max-width', ''); // Restaurar el ancho original
+            $content.css('width', ''); // Restaurar el ancho original
+            $toggleButton.text("▲");
+            $toggleButton.attr('title', "Maximizar área de lectura");
+            localStorage.setItem('headerHidden', false);
+        } else {
+            $headerBar.hide();
+            $pageTitle.hide();
+            $siteNav.hide();
+            $headerOptions.hide();
+            $pageCounter.hide(); // Esconder el contador de páginas
+            $body.addClass('no-nav').css('padding-top', '10px');
+            
+            // Solo aplicar max-width si no es 0%
+            if (newMaxWidth !== '0%') {
+                $content.css('max-width', newMaxWidth); // Expandir el contenido
+                $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+                $content.css('width', newMaxWidth); // Expandir el contenido
+            }
+            
+            $toggleButton.text("▼");
+            $toggleButton.attr('title', "Restaurar área de lectura");
+            localStorage.setItem('headerHidden', true);
+        }
+    }
+
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+        $headerBar.hide();
+        $pageTitle.hide();
+        $siteNav.hide();
+        $headerOptions.hide();
+        $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+        $body.addClass('no-nav').css('padding-top', '10px');
+        
+        // Solo aplicar max-width si no es 0%
+        if (newMaxWidth !== '0%') {
+            $content.css('max-width', newMaxWidth); // Expandir el contenido
+            $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+            $content.css('width', newMaxWidth); // Expandir el contenido
+        }
+        
+        $toggleButton.text("▼");
+        $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+        $headerBar.show();
+        $pageTitle.show();
+        $siteNav.show();
+        $headerOptions.show();
+        $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+        $body.removeClass('no-nav').css('padding-top', '');
+        $content.css('max-width', ''); // Restaurar el ancho original
+        $body.css('max-width', ''); // Restaurar el ancho original
+        $content.css('width', ''); // Restaurar el ancho original
+        $toggleButton.text("▲");
+        $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div></div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_adultos_js.js"></script></body></html>

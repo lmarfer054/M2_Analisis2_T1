@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx7dugk3-uawz9mukp">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>Operaciones con derivadas | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../libs/exe_effects/exe_effects.js"> </script>
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx7dugk3-uawz9mukp" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</a>
+</li>
+<li> <a href="../html/1-introduccion-a-las-derivadas.html" class="daddy">1. Introducción a las derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/11-tasa-de-variacion-media-y-tasa-de-variacion-ins.html" class="no-ch">1.1. Tasa de variación media y tasa de variación instantánea</a>
+</li>
+<li> <a href="../html/12-concepto-de-derivada.html" class="no-ch">1.2. Concepto de derivada</a>
+</li>
+<li> <a href="../html/13-derivabilidad-de-una-funcion.html" class="no-ch">1.3. Derivabilidad de una función</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-interpretacion-y-calculo-de-derivadas.html" class="daddy">2. Interpretación y cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/21-interpretacion-geometrica-de-la-derivada.html" class="no-ch">2.1. Interpretación geométrica de la derivada</a>
+</li>
+<li> <a href="../html/22-funcion-derivada-reglas-de-derivacion.html" class="no-ch">2.2. Función derivada. Reglas de derivación</a>
+</li>
+<li> <a href="../html/23-algebra-de-derivadas.html" class="no-ch">2.3. Álgebra de derivadas</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-especial-selectividad.html" class="no-ch">3. Especial Selectividad</a>
+</li>
+<li class="current-page-parent"> <a href="../html/suplemento-calculo-de-derivadas.html" class="daddy">Suplemento: cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/derivadas-inmediatas.html" class="no-ch">Derivadas inmediatas</a>
+</li>
+<li class="active"> <a href="../html/operaciones-con-derivadas.html" class="active no-ch">Operaciones con derivadas</a>
+</li>
+<li> <a href="../html/derivadas-compuestas-regla-de-la-cadena.html" class="no-ch">Derivadas compuestas. Regla de la cadena</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx7dugk3-uawz9mukp" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivada. Interpretación geométrica. Cálculo de derivadas</p></div>
+<div class="page-header"><h1 class="page-title">Operaciones con derivadas</h1></div>
+</header><div id="page-content-page-mx7dugk3-uawz9mukp" class="page-content">
+<article id="block-mx7eej8q-t4nva1ism" class="box sin-nada">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796292883176-62ld71ij2" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796292883176-62ld71ij2&quot;}">
+<div class="exe-text-template">
+    <div style="border: 2px solid #007932; border-radius: 15px; overflow: hidden; margin: 20px auto; width: 100%; box-shadow: 0 4px 6px rgba(0,0,0,0.05); background-color: #ffffff;">
+<table style="width: 100%; border-collapse: collapse; font-family: 'Segoe UI', Arial, sans-serif; text-align: center; color: #333333;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff;">
+<th style="padding: 14px 10px; border-right: 1px solid #ffffff; width: 18%; font-size: 1.05em;">Operación</th>
+<th style="padding: 14px 10px; border-right: 1px solid #ffffff; width: 26%; font-size: 1.05em;">Derivada</th>
+<th style="padding: 14px 10px; width: 56%; font-size: 1.05em;">Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = k \cdot u \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f'(x) = k \cdot u' \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f(x) = 7x^4 \) <span style="color: #007932; font-weight: bold; margin: 0 10px;">→</span> \( f'(x) = 7 \cdot 4x^3 = 28x^3 \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = \dfrac{k}{u} \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f'(x) = \dfrac{-k \cdot u'}{u^2} \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f(x) = \dfrac{3}{4x} \) <span style="color: #007932; font-weight: bold; margin: 0 10px;">→</span> \( f'(x) = \dfrac{-3 \cdot 4}{(4x)^2} = \dfrac{-12}{16x^2} \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = u + v \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f'(x) = u' + v' \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f(x) = 5x^2 + 4x \) <span style="color: #007932; font-weight: bold; margin: 0 10px;">→</span> \( f'(x) = 10x + 4 \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = u - v \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f'(x) = u' - v' \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f(x) = x^3 - 6x^2 \) <span style="color: #007932; font-weight: bold; margin: 0 10px;">→</span> \( f'(x) = 3x^2 - 12x \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = u + v - w \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f'(x) = u' + v' - w' \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f(x) = x^4 + \operatorname{sen}(2x) - e^{5x} \) <span style="color: #007932; font-weight: bold; margin: 0 10px;">→</span> \( f'(x) = 4x^3 + 2\cos(2x) - 5e^{5x} \)</td>
+</tr>
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f(x) = u \cdot v \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5; border-right: 1px solid #d1fae5;">\( f'(x) = u' \cdot v + u \cdot v' \)</td>
+<td style="padding: 14px 10px; border-bottom: 1px solid #d1fae5;">\( f(x) = x^5 \cdot \operatorname{sen}(9x) \) <span style="color: #007932; font-weight: bold; margin: 0 10px;">→</span> \( f'(x) = 5x^4 \cdot \operatorname{sen}(9x) + x^5 \cdot 9\cos(9x) \)</td>
+</tr>
+<tr>
+<td style="padding: 14px 10px; border-right: 1px solid #d1fae5;">\( f(x) = \dfrac{u}{v} \)</td>
+<td style="padding: 14px 10px; border-right: 1px solid #d1fae5;">\( f'(x) = \dfrac{u' \cdot v - u \cdot v'}{v^2} \)</td>
+<td style="padding: 14px 10px;">\( f(x) = \dfrac{x^2 - 3}{x^5} \) <span style="color: #007932; font-weight: bold; margin: 0 10px;">→</span> \( f'(x) = \dfrac{2x \cdot x^5 - (x^2 - 3) \cdot 5x^4}{(x^5)^2} \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</article><article id="block-mx7euyls-o7572o97d" class="box sin-nada">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796293649582-olojabe5a" class="idevice_node text fx-verde" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796293649582-olojabe5a&quot;}">
+<div class="exe-text-template">
+    <div class="exe-fx exe-tabs" style="font-family: 'Segoe UI', Arial, sans-serif; color: #1e293b; line-height: 1.6;"><!-- PESTAÑA 1: SUMA -->
+<h2>Derivada de una suma</h2>
+<div style="background-color: #f0fdf4; border-left: 5px solid #007932; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 18px;">
+<p style="margin: 0 0 8px 0; font-weight: bold; color: #007932; font-size: 1.05rem;">Regla general</p>
+<p style="margin: 0;">La derivada de una suma (o resta) de funciones es la suma (o resta) de las derivadas de cada término por separado:</p>
+<div style="text-align: center; margin-top: 8px; font-size: 1.1rem;">\[ z(x) = f(x) \pm g(x) \quad \Longrightarrow \quad z'(x) = f'(x) \pm g'(x) \]</div>
+</div>
+<div style="background-color: #ffffff; border: 1px solid #bbf7d0; border-radius: 8px; padding: 18px 20px; margin-bottom: 16px;">
+<p style="margin: 0 0 10px 0; font-weight: bold; color: #166534; border-bottom: 1px solid #dcfce7; padding-bottom: 6px;">Ejemplo resuelto</p>
+<p style="margin: 0 0 10px 0;">Para resolver la derivada de toda la función se aplica la fórmula de la derivada de una potencia a cada término de la suma:</p>
+<div style="background-color: #f8fafc; border-radius: 6px; padding: 12px 16px; border: 1px solid #e2e8f0;">\[ f(x) = 3x^2 + 5x \] \[ f'(x) = 6x + 5 \]</div>
+</div>
+<!-- PESTAÑA 2: PRODUCTO -->
+<h2>Derivada de un producto</h2>
+<div style="background-color: #f0fdf4; border-left: 5px solid #007932; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 18px;">
+<p style="margin: 0 0 8px 0; font-weight: bold; color: #007932; font-size: 1.05rem;">Fórmula de la derivada de un producto</p>
+<p style="margin: 0;">Multiplicamos la derivada del primer factor por el segundo sin derivar y sumamos el primer factor sin derivar por la derivada del segundo:</p>
+<div style="text-align: center; margin-top: 8px; font-size: 1.1rem;">\[ z(x) = f(x) \cdot g(x) \quad \Longrightarrow \quad z'(x) = f'(x) \cdot g(x) + f(x) \cdot g'(x) \]</div>
+</div>
+<!-- Producto: Ejemplo 1 -->
+<div style="background-color: #ffffff; border: 1px solid #bbf7d0; border-radius: 8px; padding: 18px 20px; margin-bottom: 16px;">
+<p style="margin: 0 0 10px 0; font-weight: bold; color: #166534; border-bottom: 1px solid #dcfce7; padding-bottom: 6px;">Ejemplo 1: Exponencial por trigonométrica</p>
+<p style="margin: 0 0 8px 0;">\[ f(x) = 4^x \cdot \operatorname{sen}(x) \]</p>
+<p style="margin: 0 0 10px 0;">La derivada del primer término del producto es \( 4^x \cdot \ln(4) \), y la derivada del seno es el coseno. Por lo tanto, la derivada de la multiplicación es:</p>
+<div style="background-color: #f8fafc; border-radius: 6px; padding: 12px 16px; border: 1px solid #e2e8f0;">\[ f'(x) = 4^x \cdot \ln(4) \cdot \operatorname{sen}(x) + 4^x \cdot \cos(x) \]</div>
+</div>
+<!-- Producto: Ejemplo 2 -->
+<div style="background-color: #ffffff; border: 1px solid #bbf7d0; border-radius: 8px; padding: 18px 20px; margin-bottom: 16px;">
+<p style="margin: 0 0 10px 0; font-weight: bold; color: #166534; border-bottom: 1px solid #dcfce7; padding-bottom: 6px;">Ejemplo 2: Producto de dos funciones polinómicas</p>
+<p style="margin: 0 0 8px 0;">En este ejemplo resolveremos la derivada de dos funciones potenciales multiplicándose:</p>
+<p style="margin: 0 0 10px 0;">\[ f(x) = 5x^2 \cdot (x^3 + 4x - 6) \]</p>
+<p style="margin: 0 0 6px 0;">Primero calculamos la derivada de cada función por separado:</p>
+<ul style="margin: 0 0 12px 0; padding-left: 22px;">
+<li>
+<p>\( \dfrac{d}{dx}\,(5x^2) = 10x \)</p>
+</li>
+<li>
+<p>\( \dfrac{d}{dx}\,(x^3 + 4x - 6) = 3x^2 + 4 \)</p>
+</li>
+</ul>
+<p style="margin: 0 0 8px 0;">Aplicamos la fórmula del producto y simplificamos el resultado obtenido:</p>
+<div style="background-color: #f8fafc; border-radius: 6px; padding: 12px 16px; border: 1px solid #e2e8f0;">\[ \begin{aligned} f'(x) &amp;= 10x \cdot (x^3 + 4x - 6) + 5x^2 \cdot (3x^2 + 4) \\ &amp;= 10x^4 + 40x^2 - 60x + 15x^4 + 20x^2 \\ &amp;= 25x^4 + 60x^2 - 60x \end{aligned} \]</div>
+</div>
+<!-- Producto: Ejemplo 3 -->
+<div style="background-color: #ffffff; border: 1px solid #bbf7d0; border-radius: 8px; padding: 18px 20px; margin-bottom: 16px;">
+<p style="margin: 0 0 10px 0; font-weight: bold; color: #166534; border-bottom: 1px solid #dcfce7; padding-bottom: 6px;">Ejemplo 3: Exponencial por logaritmo natural</p>
+<p style="margin: 0 0 8px 0;">Vamos a resolver el producto entre una función exponencial y un logaritmo natural:</p>
+<p style="margin: 0 0 10px 0;">\[ f(x) = 4^{3x} \cdot \ln(x^2) \]</p>
+<p style="margin: 0 0 6px 0;">Calculamos la derivada de cada función por separado:</p>
+<ul style="margin: 0 0 12px 0; padding-left: 22px;">
+<li>
+<p>\( \dfrac{d}{dx}\,(4^{3x}) = 4^{3x} \cdot \ln(4) \cdot 3 \)</p>
+</li>
+<li>
+<p>\( \dfrac{d}{dx}\,\ln(x^2) = \dfrac{2x}{x^2} = \dfrac{2}{x} \)</p>
+</li>
+</ul>
+<p style="margin: 0 0 8px 0;">De modo que el producto de funciones derivado es:</p>
+<div style="background-color: #f8fafc; border-radius: 6px; padding: 12px 16px; border: 1px solid #e2e8f0;">\[ f'(x) = 4^{3x} \cdot \ln(4) \cdot 3 \cdot \ln(x^2) + 4^{3x} \cdot \dfrac{2}{x} \]</div>
+</div>
+<!-- PESTAÑA 3: COCIENTE -->
+<h2>Derivada de un cociente</h2>
+<div style="background-color: #f0fdf4; border-left: 5px solid #007932; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 18px;">
+<p style="margin: 0 0 8px 0; font-weight: bold; color: #007932; font-size: 1.05rem;">Fórmula de la derivada de un cociente</p>
+<div style="text-align: center; margin-top: 8px; font-size: 1.1rem;">\[ z(x) = \dfrac{f(x)}{g(x)} \quad \Longrightarrow \quad z'(x) = \dfrac{f'(x) \cdot g(x) - f(x) \cdot g'(x)}{(g(x))^2} \]</div>
+</div>
+<!-- Cociente: Ejemplo 1 -->
+<div style="background-color: #ffffff; border: 1px solid #bbf7d0; border-radius: 8px; padding: 18px 20px; margin-bottom: 16px;">
+<p style="margin: 0 0 10px 0; font-weight: bold; color: #166534; border-bottom: 1px solid #dcfce7; padding-bottom: 6px;">Ejemplo 1: Cociente de polinomios</p>
+<p style="margin: 0 0 8px 0;">\[ f(x) = \dfrac{x^3 + 4x^2}{5x^2 - 8} \]</p>
+<p style="margin: 0 0 10px 0;">Tanto en el numerador como en el denominador tenemos un polinomio, así que aplicamos la fórmula del cociente junto con la derivada de una suma (o resta) y de una potencia:</p>
+<div style="background-color: #f8fafc; border-radius: 6px; padding: 12px 16px; border: 1px solid #e2e8f0; overflow-x: auto;">\[ \begin{aligned} f'(x) &amp;= \dfrac{(3x^2 + 8x) \cdot (5x^2 - 8) - (x^3 + 4x^2) \cdot 10x}{(5x^2 - 8)^2} \\[8pt] &amp;= \dfrac{15x^4 - 24x^2 + 40x^3 - 64x - 10x^4 - 40x^3}{25x^4 + 64 - 80x^2} \\[8pt] &amp;= \dfrac{5x^4 - 24x^2 - 64x}{25x^4 - 80x^2 + 64} \end{aligned} \]</div>
+</div>
+<!-- Cociente: Ejemplo 2 -->
+<div style="background-color: #ffffff; border: 1px solid #bbf7d0; border-radius: 8px; padding: 18px 20px; margin-bottom: 16px;">
+<p style="margin: 0 0 10px 0; font-weight: bold; color: #166534; border-bottom: 1px solid #dcfce7; padding-bottom: 6px;">Ejemplo 2: Polinomio entre función trigonométrica</p>
+<p style="margin: 0 0 8px 0;">En este ejemplo derivaremos una función potencial dividida entre una función trigonométrica:</p>
+<p style="margin: 0 0 10px 0;">\[ f(x) = \dfrac{3x^2 + 4x}{\operatorname{sen}(2x)} \]</p>
+<p style="margin: 0 0 6px 0;">Primero calculamos la derivada de cada función por separado:</p>
+<ul style="margin: 0 0 12px 0; padding-left: 22px;">
+<li>
+<p>\( \dfrac{d}{dx}\,(3x^2 + 4x) = 6x + 4 \)</p>
+</li>
+<li>
+<p>\( \dfrac{d}{dx}\,\operatorname{sen}(2x) = 2\cos(2x) \)</p>
+</li>
+</ul>
+<p style="margin: 0 0 8px 0;">Por lo tanto, la derivada de toda la función es:</p>
+<div style="background-color: #f8fafc; border-radius: 6px; padding: 12px 16px; border: 1px solid #e2e8f0; overflow-x: auto;">\[ f'(x) = \dfrac{(6x + 4) \cdot \operatorname{sen}(2x) - (3x^2 + 4x) \cdot 2\cos(2x)}{\operatorname{sen}^2(2x)} \]</div>
+</div>
+<!-- Cociente: Ejemplo 3 -->
+<div style="background-color: #ffffff; border: 1px solid #bbf7d0; border-radius: 8px; padding: 18px 20px; margin-bottom: 16px;">
+<p style="margin: 0 0 10px 0; font-weight: bold; color: #166534; border-bottom: 1px solid #dcfce7; padding-bottom: 6px;">Ejemplo 3: Constante dividida entre una función</p>
+<p style="margin: 0 0 8px 0;">En este caso hallaremos la derivada de una constante dividida entre una función:</p>
+<p style="margin: 0 0 10px 0;">\[ f(x) = \dfrac{10}{x^2 + 3x - 9} \]</p>
+<p style="margin: 0 0 6px 0;">Calculamos la derivada del numerador y del denominador por separado:</p>
+<ul style="margin: 0 0 12px 0; padding-left: 22px;">
+<li>
+<p>\( \dfrac{d}{dx}\,(10) = 0 \)</p>
+</li>
+<li>
+<p>\( \dfrac{d}{dx}\,(x^2 + 3x - 9) = 2x + 3 \)</p>
+</li>
+</ul>
+<p style="margin: 0 0 8px 0;">Hallamos la derivada de toda la división:</p>
+<div style="background-color: #f8fafc; border-radius: 6px; padding: 12px 16px; border: 1px solid #e2e8f0; overflow-x: auto;">\[ f'(x) = \dfrac{0 \cdot (x^2 + 3x - 9) - 10 \cdot (2x + 3)}{(x^2 + 3x - 9)^2} = \dfrac{-20x - 30}{(x^2 + 3x - 9)^2} \]</div>
+<div style="margin-top: 16px; background-color: #f0fdf4; border: 2px solid #007932; border-radius: 8px; padding: 14px 18px;">
+<p style="margin: 0 0 8px 0; font-weight: bold; color: #007932;">Atajo: derivada de una constante entre una función</p>
+<p style="margin: 0 0 8px 0;">Como la derivada de una constante siempre es \( 0 \), podemos deducir una fórmula directa para estos casos:</p>
+<div style="text-align: center; font-size: 1.1rem;">\[ z(x) = \dfrac{k}{f(x)} \quad \Longrightarrow \quad z'(x) = \dfrac{-k \cdot f'(x)}{(f(x))^2} \]</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/derivadas-inmediatas.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/derivadas-compuestas-regla-de-la-cadena.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"><div id="siteUserFooter"> <div><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+   return;
+    }
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+   'position': 'absolute',
+   'top': '5px',
+   'right': '10px',
+   'z-index': '1000',
+   'background': 'none',
+   'border': 'none',
+   'color': 'black',
+   'fontSize': '1.5rem',
+   'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+   var currentlyHidden = $headerBar.css('display') === 'none';
+   
+   if (currentlyHidden) {
+  $headerBar.show();
+  $pageTitle.show();
+  $siteNav.show();
+  $headerOptions.show();
+  $pageCounter.show(); // Mostrar el contador de páginas
+  $body.removeClass('no-nav').css('padding-top', '');
+  $content.css('max-width', ''); // Restaurar el ancho original
+  $body.css('max-width', ''); // Restaurar el ancho original
+  $content.css('width', ''); // Restaurar el ancho original
+  $toggleButton.text("▲");
+  $toggleButton.attr('title', "Maximizar área de lectura");
+  localStorage.setItem('headerHidden', false);
+   } else {
+  $headerBar.hide();
+  $pageTitle.hide();
+  $siteNav.hide();
+  $headerOptions.hide();
+  $pageCounter.hide(); // Esconder el contador de páginas
+  $body.addClass('no-nav').css('padding-top', '10px');
+  
+  // Solo aplicar max-width si no es 0%
+  if (newMaxWidth !== '0%') {
+ $content.css('max-width', newMaxWidth); // Expandir el contenido
+ $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+ $content.css('width', newMaxWidth); // Expandir el contenido
+  }
+  
+  $toggleButton.text("▼");
+  $toggleButton.attr('title', "Restaurar área de lectura");
+  localStorage.setItem('headerHidden', true);
+   }
+    }
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+   $headerBar.hide();
+   $pageTitle.hide();
+   $siteNav.hide();
+   $headerOptions.hide();
+   $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+   $body.addClass('no-nav').css('padding-top', '10px');
+   
+   // Solo aplicar max-width si no es 0%
+   if (newMaxWidth !== '0%') {
+  $content.css('max-width', newMaxWidth); // Expandir el contenido
+  $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+  $content.css('width', newMaxWidth); // Expandir el contenido
+   }
+   
+   $toggleButton.text("▼");
+   $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+   $headerBar.show();
+   $pageTitle.show();
+   $siteNav.show();
+   $headerOptions.show();
+   $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+   $body.removeClass('no-nav').css('padding-top', '');
+   $content.css('max-width', ''); // Restaurar el ancho original
+   $body.css('max-width', ''); // Restaurar el ancho original
+   $content.css('width', ''); // Restaurar el ancho original
+   $toggleButton.text("▲");
+   $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div>
+</div></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

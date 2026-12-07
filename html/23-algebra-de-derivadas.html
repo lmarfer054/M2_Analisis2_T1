@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx5upauj-hz8kjrlo7">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>2.3. Álgebra de derivadas | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx5upauj-hz8kjrlo7" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</a>
+</li>
+<li> <a href="../html/1-introduccion-a-las-derivadas.html" class="daddy">1. Introducción a las derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/11-tasa-de-variacion-media-y-tasa-de-variacion-ins.html" class="no-ch">1.1. Tasa de variación media y tasa de variación instantánea</a>
+</li>
+<li> <a href="../html/12-concepto-de-derivada.html" class="no-ch">1.2. Concepto de derivada</a>
+</li>
+<li> <a href="../html/13-derivabilidad-de-una-funcion.html" class="no-ch">1.3. Derivabilidad de una función</a>
+</li>
+</ul>
+</li>
+<li class="current-page-parent"> <a href="../html/2-interpretacion-y-calculo-de-derivadas.html" class="daddy">2. Interpretación y cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/21-interpretacion-geometrica-de-la-derivada.html" class="no-ch">2.1. Interpretación geométrica de la derivada</a>
+</li>
+<li> <a href="../html/22-funcion-derivada-reglas-de-derivacion.html" class="no-ch">2.2. Función derivada. Reglas de derivación</a>
+</li>
+<li class="active"> <a href="../html/23-algebra-de-derivadas.html" class="active no-ch">2.3. Álgebra de derivadas</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-especial-selectividad.html" class="no-ch">3. Especial Selectividad</a>
+</li>
+<li> <a href="../html/suplemento-calculo-de-derivadas.html" class="daddy">Suplemento: cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/derivadas-inmediatas.html" class="no-ch">Derivadas inmediatas</a>
+</li>
+<li> <a href="../html/operaciones-con-derivadas.html" class="no-ch">Operaciones con derivadas</a>
+</li>
+<li> <a href="../html/derivadas-compuestas-regla-de-la-cadena.html" class="no-ch">Derivadas compuestas. Regla de la cadena</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx5upauj-hz8kjrlo7" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivada. Interpretación geométrica. Cálculo de derivadas</p></div>
+<div class="page-header"><h1 class="page-title">2.3. Álgebra de derivadas</h1></div>
+</header><div id="page-content-page-mx5upauj-hz8kjrlo7" class="page-content">
+<article id="block-mx5upaum-fpj763ekl" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Suma y producto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-29rydjjml" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-29rydjjml&quot;}">
+<div class="exe-text-template">
+    <p>Las principales reglas del álgebra de derivadas son las dos que te proponemos seguidamente. Si tenemos dos funciones \(g(x)\) y \(h(x)\), la derivada de la suma y el producto de ambas se obtiene de la siguiente forma:</p>
+<table border="0" cellpadding="15" style="width: 100%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 99.9169%; text-align: center;">
+<p><span style="color: #007932;"><strong>Derivada de la suma de funciones</strong></span></p>
+<p>\(f(x)=g(x)+h(x)\)</p>
+<p>\(\boldsymbol{f^{\prime}(x)=g^{\prime}(x)+h^{\prime}(x)}\)</p>
+</td>
+</tr>
+<tr>
+<td style="width: 99.9169%; text-align: center;">
+<p><span style="color: #007932;"><strong>Derivada del producto de funciones</strong></span></p>
+<p>\(f(x)=g(x)\cdot h(x)\)</p>
+<p>\(\boldsymbol{f'(x)=g'(x)\cdot h(x)+h'(x)\cdot g(x)}\)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>En el capítulo de de la serie Universo Mecánico que citamos anteriormente también se tratan estas fórmulas:<a href="https://youtu.be/fLB6nHNmDXs?si=Kw6s55VTwRKWi1yN&amp;t=938" target="_blank" title="" rel="noopener"><img src="../content/resources/youtube.png" width="50" height="50" alt="" /></a></p>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-6pztlohk0" class="box caja-naranja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/teleneco.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Proximamente ...</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-f86kyrfxi" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-f86kyrfxi&quot;}">
+<div class="exe-text-template">
+    <p>En un futuro no muy lejano, una de estas fórmulas nos hará ver vacas vestidas de uniforme ... </p>
+<p><img src="../content/resources/vacavdu.jpg" width="703" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-llir4z7ci" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-kladlwcc3" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-kladlwcc3&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin: 0;">Dadas las funciones \(g(x) = \operatorname{sen}(x)\) y \(h(x) = x^2 + 4\), calcula la derivada de la suma y del producto de ambas.</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Solución" data-text-a="Solución" data-text-b="Solución"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Derivadas de cada función por separado</h4>
+<p>Antes de aplicar las reglas de derivación de la suma y del producto, calculamos la derivada de cada una de las funciones:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<ul style="margin: 0;">
+<li>\(g(x) = \operatorname{sen}(x) \implies g'(x) = \cos(x)\)</li>
+<li>\(h(x) = x^2 + 4 \implies h'(x) = 2x\)</li>
+</ul>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Derivada de la suma</h4>
+<p>Aplicamos la regla de la derivada de una suma, \(\big[g(x) + h(x)\big]' = g'(x) + h'(x)\):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin: 4px 0;">\[ \big[\operatorname{sen}(x) + (x^2 + 4)\big]' = \cos(x) + 2x = \boldsymbol{2x + \cos(x)} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Derivada del producto</h4>
+<p>Aplicamos la regla de la derivada de un producto, \(\big[g(x) \cdot h(x)\big]' = g'(x) \cdot h(x) + g(x) \cdot h'(x)\):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin: 4px 0;">\[ \big[\operatorname{sen}(x) \cdot (x^2 + 4)\big]' = \cos(x) \cdot (x^2 + 4) + \operatorname{sen}(x) \cdot (2x) = \boldsymbol{(x^2 + 4)\cos(x) + 2x\operatorname{sen}(x)} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Soluciones finales:</strong><br />Suma: <strong>\(\boldsymbol{2x + \cos(x)}\)</strong>  |  Producto: <strong>\(\boldsymbol{(x^2 + 4)\cos(x) + 2x\operatorname{sen}(x)}\)</strong></div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-1hg5clr84" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Regla de la Cadena.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-p6d6gvlxk" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-p6d6gvlxk&quot;}">
+<div class="exe-text-template">
+    <p>Normalmente, las funciones que solemos encontrarnos no son funciones simples como las que vemos en la tabla de derivadas, sino que son funciones que se obtienen como composición de funciones simples.</p>
+<table border="0" style="width: 100%; background-color: #d4fada;" cellpadding="15">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>En estos casos usamos el procedimiento conocido como <span style="color: #007932;"><strong>Regla de la Cadena</strong></span>:</p>
+<p>Si nuestra función es del tipo \(f(x)=(g \circ h )(x)=g\big(h(x)\big)\) (una composición de funciones), entonces\[f'(x)=g'\big(h(x)\big)\cdot h'(x)\] </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>Por ejemplo, si \(f(x)=\ln (x^4+3)\), llamando \(g(x)=\ln (x)\) y \(h(x)=x^4 +3\) tenemos que \(f(x)=g\big(h(x)\big)\). </p>
+<p>Aplicando la regla de la cadena  \(f'(x)=\dfrac{1}{h(x)}4x^3=\dfrac{4x^3}{x^4+3}\)</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-jv4yqtvtn" class="box caja-roja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/bidio.gif" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Vídeos</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-s5wgd8f54" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-s5wgd8f54&quot;}">
+<div class="exe-text-template">
+    <p>En los siguientes vídeos puedes ver como se aplica la regla de la cadena en la derivación de funciones compuestas:</p>
+<p>Derivadas regla de la cadena 1: <a href="https://youtu.be/6uGvzh_xhHU?si=6ZYU3Amudd2KQtf_" target="_blank" title="" rel="noopener"><img src="../content/resources/youtube.png" width="50" height="50" alt="" /></a></p>
+<p>Derivadas regla de la cadena 2: <a href="https://youtu.be/q8x-lxhR0GI?si=2EPiRVmsgwVk2HBq" target="_blank" title="" rel="noopener"><img src="../content/resources/youtube.png" width="50" height="50" alt="" /></a></p>
+</div>
+</div>
+</div>
+</article><article id="block-mx7b80sn-9ah19x271" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796287540486-giiwwxeng" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796287540486-giiwwxeng&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin: 0;">Aplica la regla de la cadena para obtener la función derivada de<strong> \(\boldsymbol{f(x) = (2x - 1)^5}\).</strong></p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Cálculo de la derivada aplicando la regla de la cadena</h4>
+<p>La función \(f(x) = (2x - 1)^5\) es una <strong>función compuesta</strong> de la forma \(\big[u(x)\big]^n\), cuya derivada según la regla de la cadena es:</p>
+<p style="text-align: center; margin: 10px 0;">\[ \Big(\big[u(x)\big]^n\Big)' = n \cdot \big[u(x)\big]^{n - 1} \cdot u'(x) \]</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Identificamos la función interior y su derivada</strong></p>
+<ul style="margin-bottom: 0;">
+<li>
+<p><strong>Función interior:</strong> \(u(x) = 2x - 1\)</p>
+</li>
+<li>
+<p><strong>Derivada de la función interior:</strong> \(u'(x) = 2\)</p>
+</li>
+<li>
+<p><strong>Exponente exterior:</strong> \(n = 5\)</p>
+</li>
+</ul>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Aplicamos la regla de la cadena y simplificamos</strong></p>
+<p>Derivamos primero la potencia exterior manteniendo intacto el interior \((2x - 1)\), y multiplicamos el resultado por la derivada de lo de dentro:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(x) = 5(2x - 1)^{5 - 1} \cdot (2x - 1)' = 5(2x - 1)^4 \cdot 2 = \boldsymbol{10(2x - 1)^4} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución final:</strong> \(\boldsymbol{f'(x) = 10(2x - 1)^4}\)</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-j2qe16d2c" class="box caja-roja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/bidio.gif" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Vídeo</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-5rmv0oxjh" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-5rmv0oxjh&quot;}">
+<div class="exe-text-template">
+    <p>Una aplicación de la regla de la cadena para las funciones trigonométricas la observamos en el siguiente vídeo: <a href="https://youtu.be/iuHY7pdcRD4?si=AD6EbA_W4--KwIo8&amp;t=18" target="_blank" title="" rel="noopener"><img src="../content/resources/youtube.png" width="50" height="50" alt="" /></a></p>
+<div style="text-align: center;"><br /></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-l16563e04" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-zcre9zefo" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-zcre9zefo&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Calcula la derivada de cada una de las siguientes funciones:</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-around; align-items: center; gap: 18px; margin: 14px 0 4px 0;"><span>\(f(x) = \dfrac{x^2 + 4x}{x^5 + x^3}\)</span> <span>\(g(x) = \cos\left(\dfrac{x^2 + 3}{x - 1}\right)\)</span> <span>\(h(x) = \ln\left(\dfrac{1}{\cos(x)}\right)\)</span></div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Resultados" data-text-a="Resultados" data-text-b="Resultados"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Derivada de \(f(x) = \dfrac{x^2 + 4x}{x^5 + x^3}\)</h4>
+<p>Aplicamos la <strong>regla del cociente</strong>, \(\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}\):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin-top: 4px;">\[ f'(x) = \frac{(2x + 4)(x^5 + x^3) - (x^2 + 4x)(5x^4 + 3x^2)}{(x^5 + x^3)^2} \]</p>
+<p>Desarrollamos los productos del numerador y agrupamos términos semejantes:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f'(x) = \frac{(2x^6 + 4x^5 + 2x^4 + 4x^3) - (5x^6 + 20x^5 + 3x^4 + 12x^3)}{(x^5 + x^3)^2} = \boldsymbol{\frac{-3x^6 - 16x^5 - x^4 - 8x^3}{(x^5 + x^3)^2}} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Derivada de \(g(x) = \cos\left(\dfrac{x^2 + 3}{x - 1}\right)\)</h4>
+<p>Aplicamos la <strong>regla de la cadena</strong> para el coseno y la <strong>regla del cociente</strong> para derivar su argumento:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin-top: 4px;">\[ g'(x) = -\operatorname{sen}\left(\frac{x^2 + 3}{x - 1}\right) \cdot \frac{(2x)(x - 1) - (x^2 + 3)(1)}{(x - 1)^2} \]</p>
+<p>Simplificamos el numerador de la fracción (\(2x^2 - 2x - x^2 - 3 = x^2 - 2x - 3\)):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ g'(x) = \boldsymbol{-\frac{x^2 - 2x - 3}{(x - 1)^2}\operatorname{sen}\left(\frac{x^2 + 3}{x - 1}\right)} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Derivada de \(h(x) = \ln\left(\dfrac{1}{\cos(x)}\right)\)</h4>
+<p>Primero simplificamos la expresión aplicando las <strong>propiedades de los logaritmos</strong> (\(\ln\left(\frac{a}{b}\right) = \ln a - \ln b\) y \(\ln 1 = 0\)):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin-top: 4px;">\[ h(x) = \ln(1) - \ln(\cos(x)) = -\ln(\cos(x)) \]</p>
+<p>Ahora aplicamos la <strong>regla de la cadena</strong> y la identidad trigonométrica \(\dfrac{\operatorname{sen}(x)}{\cos(x)} = \tan(x)\):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ h'(x) = -\left(\frac{1}{\cos(x)} \cdot \big(-\operatorname{sen}(x)\big)\right) = \frac{\operatorname{sen}(x)}{\cos(x)} = \boldsymbol{\tan(x)} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Resumen de soluciones:</strong><br />\(f'(x) = \dfrac{-3x^6 - 16x^5 - x^4 - 8x^3}{(x^5 + x^3)^2}\)  |  \(g'(x) = -\dfrac{x^2 - 2x - 3}{(x - 1)^2}\operatorname{sen}\left(\dfrac{x^2 + 3}{x - 1}\right)\)  |  \(h'(x) = \tan(x)\)</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx7buncx-pkutzcm9c" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Fórmula. Derivada de un cociente.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796288596160-vd4psyap9" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796288596160-vd4psyap9&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><table border="0" cellpadding="15" style="width: 100%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 99.918%;">
+<p>Si tenemos una función \(f(x)=\dfrac{g(x)}{h(x)}\), calculamos su derivada:</p>
+<p>\[\boldsymbol{f'(x)=\dfrac{g'(x)h(x)-g(x)h'(x)}{\big(h(x)\big)^{2}}} \]</p>
+</td>
+</tr>
+</tbody>
+</table><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Desarrollo" data-text-a="Desarrollo" data-text-b="Desarrollo"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p style="text-align: center;">\(<br />f(x)=\dfrac{g(x)}{h(x)}=g(x)(h(x))^{-1}<br />\)</p>
+<p>Derivemos primero la función \(p(x)=(h(x))^{-1}\)</p>
+<p style="text-align: center;">\(<br />\begin{align*}<br />p^{\prime}(x) &amp;= -1(h(x))^{-1-1}h^{\prime}(x) \\<br />&amp;\implies p^{\prime}(x) = -(h(x))^{-2}h^{\prime}(x) = -\dfrac{h^{\prime}(x)}{\big(h(x)\big)^{2}}<br />\end{align*} \)</p>
+<p style="text-align: center;"><br />\(<br />f(x)=\dfrac{g(x)}{h(x)}=g(x)(h(x))^{-1}=g(x)p(x)<br />\)</p>
+<p style="text-align: left;"><br />Aplicando la regla del producto:</p>
+<p style="text-align: center;"><br />\(<br />f^{\prime}(x)=g^{\prime}(x)p(x)+g(x)p^{\prime}(x)=g^{\prime}(x)(h(x))^{-1}+g(x)\left(-\dfrac{h^{\prime}(x)}{\big(h(x)\big)^{2}}\right)=\dfrac{g^{\prime}(x)}{h(x)}-\dfrac{g(x)h^{\prime}(x)}{\big(h(x)\big)^{2}}<br />\)</p>
+<p><br />Operando</p>
+<h3><br />\[<br />\boxed{f^{\prime}(x)=\dfrac{g^{\prime}(x)h(x)-g(x)h^{\prime}(x)}{\big(h(x)\big)^{2}}} <br />\]</h3>
+<p>Este es un resultado importante que deberás utilizar a la hora de calcular la derivada de un cociente.</p>
+<p> </p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaum-pvj4wunab" class="box no-header">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaum-l9uhn2fqd" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaum-l9uhn2fqd&quot;}">
+<p>Para que te sea más práctico, ponemos a tu disposición dos tablas de derivadas que recogen todo lo anterior, para que utilices la que te resulte más cómoda: <a href="../content/resources/lista_compuesta.pdf" target="_blank">tabla 1</a>, <a href="../content/resources/lista_compuesta2.pdf" target="_blank">tabla 2</a>.</p>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/22-funcion-derivada-reglas-de-derivacion.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/3-especial-selectividad.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"><div id="siteUserFooter"> <div><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+   return;
+    }
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+   'position': 'absolute',
+   'top': '5px',
+   'right': '10px',
+   'z-index': '1000',
+   'background': 'none',
+   'border': 'none',
+   'color': 'black',
+   'fontSize': '1.5rem',
+   'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+   var currentlyHidden = $headerBar.css('display') === 'none';
+   
+   if (currentlyHidden) {
+  $headerBar.show();
+  $pageTitle.show();
+  $siteNav.show();
+  $headerOptions.show();
+  $pageCounter.show(); // Mostrar el contador de páginas
+  $body.removeClass('no-nav').css('padding-top', '');
+  $content.css('max-width', ''); // Restaurar el ancho original
+  $body.css('max-width', ''); // Restaurar el ancho original
+  $content.css('width', ''); // Restaurar el ancho original
+  $toggleButton.text("▲");
+  $toggleButton.attr('title', "Maximizar área de lectura");
+  localStorage.setItem('headerHidden', false);
+   } else {
+  $headerBar.hide();
+  $pageTitle.hide();
+  $siteNav.hide();
+  $headerOptions.hide();
+  $pageCounter.hide(); // Esconder el contador de páginas
+  $body.addClass('no-nav').css('padding-top', '10px');
+  
+  // Solo aplicar max-width si no es 0%
+  if (newMaxWidth !== '0%') {
+ $content.css('max-width', newMaxWidth); // Expandir el contenido
+ $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+ $content.css('width', newMaxWidth); // Expandir el contenido
+  }
+  
+  $toggleButton.text("▼");
+  $toggleButton.attr('title', "Restaurar área de lectura");
+  localStorage.setItem('headerHidden', true);
+   }
+    }
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+   $headerBar.hide();
+   $pageTitle.hide();
+   $siteNav.hide();
+   $headerOptions.hide();
+   $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+   $body.addClass('no-nav').css('padding-top', '10px');
+   
+   // Solo aplicar max-width si no es 0%
+   if (newMaxWidth !== '0%') {
+  $content.css('max-width', newMaxWidth); // Expandir el contenido
+  $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+  $content.css('width', newMaxWidth); // Expandir el contenido
+   }
+   
+   $toggleButton.text("▼");
+   $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+   $headerBar.show();
+   $pageTitle.show();
+   $siteNav.show();
+   $headerOptions.show();
+   $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+   $body.removeClass('no-nav').css('padding-top', '');
+   $content.css('max-width', ''); // Restaurar el ancho original
+   $body.css('max-width', ''); // Restaurar el ancho original
+   $content.css('width', ''); // Restaurar el ancho original
+   $toggleButton.text("▲");
+   $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div>
+</div></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

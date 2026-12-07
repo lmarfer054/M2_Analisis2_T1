@@ -1,0 +1,311 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>1.2. Concepto de derivada | MT2 - Tema 4.1: Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta http-equiv="content-language" content="es" />
+<meta name="author" content="IEDA" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site exe-auto-math" id="exe-node-18"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<div id="header" ><div id="headerContent">MT2 - Tema 4.1: Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</div></div>
+<div id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</a></li>
+   <li class="current-page-parent"><a href="1_introduccin_a_las_derivadas.html" class="current-page-parent daddy">1. Introducción a las derivadas</a>
+   <ul>
+      <li><a href="11_tasa_de_variacin_media_y_tasa_de_variacin_instantnea.html" class="no-ch">1.1. Tasa de variación media y tasa de variación instantánea</a></li>
+      <li id="active"><a href="12_concepto_de_derivada.html" class="active no-ch">1.2. Concepto de derivada</a></li>
+      <li><a href="13_derivabilidad_de_una_funcin.html" class="no-ch">1.3. Derivabilidad de una función</a></li>
+   </ul>
+   </li>
+   <li><a href="2_interpretacin_y_clculo_de_derivadas.html" class="daddy">2. Interpretación y cálculo de derivadas</a>
+   <ul class="other-section">
+      <li><a href="21_interpretacin_geomtrica_de_la_derivada.html" class="no-ch">2.1. Interpretación geométrica de la derivada</a></li>
+      <li><a href="22_funcin_derivada_reglas_de_derivacin.html" class="no-ch">2.2. Función derivada. Reglas de derivación</a></li>
+      <li><a href="23_lgebra_de_derivadas.html" class="no-ch">2.3. Álgebra de derivadas</a></li>
+   </ul>
+   </li>
+   <li><a href="3_especial_selectividad.html" class="no-ch">3. Especial Selectividad</a></li>
+</ul>
+</div>
+<div id='topPagination'>
+<div class="pagination noprt">
+<a href="11_tasa_de_variacin_media_y_tasa_de_variacin_instantnea.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="13_derivabilidad_de_una_funcin.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="main-wrapper">
+<div id="main"><a name="main"></a>
+<div id="nodeDecoration"><h1 id="nodeTitle">1.2. Concepto de derivada</h1></div>
+<div class="iDevice_wrapper activityIdevice em_iDevice em_iDevice_activity" id="id92">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Definición. Derivada.</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta92_25_2" class="block iDevice_content">
+<table border="0" style="width: 100%; background-color: #d4fada;" cellpadding="15">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si tenemos una función \(f(x)\), llamamos <strong>derivada</strong> de la función en un punto \(x = a\) a la Tasa de Variación Instantánea de la función en el punto \(a\). Se denota como \(f'(a)\).</p>
+<p><br />Así, según la definición por límites, tenemos que:</p>
+<p><br />\[f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}\]</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br />Recuerda que para que esta derivada (\(f'(a)\)) exista, deben existir los límites laterales y coincidir.</p>
+<table border="0" style="width: 100%; background-color: #d4fada;" cellpadding="15">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>De la misma forma, podemos definir las <strong>derivadas laterales</strong> como:</p>
+<p><br /><strong><span style="color: #008000;">Derivada por la derecha</span></strong> (\(f'(a)^+\))</p>
+<p><br />Se calcula aproximando \(h\) a cero desde los valores positivos (\(h &gt; 0\)):</p>
+<p><br />\[f'(a)^+ = \lim_{h \to 0^+} \frac{f(a+h) - f(a)}{h}\]</p>
+<p><br /><span style="color: #008000;"><strong>Derivada por la izquierda</strong></span> (\(f'(a)^-\))</p>
+<p><br />Se calcula aproximando \(h\) a cero desde los valores negativos (\(h &lt; 0\)):</p>
+<p><br />\[f'(a)^- = \lim_{h \to 0^-} \frac{f(a+h) - f(a)}{h}\]</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p><br /><strong>Condición de Existencia:</strong> La derivada \(f'(a)\) existe si, y solo si, las derivadas laterales existen y son iguales: \(f'(a)^+ = f'(a)^-\).</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id93">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta93_10" class="block iDevice_content">
+<table style="width: 300px; height: 248px;" border="1" align="right">
+<tbody>
+<tr style="height: 201px;">
+<td style="border: 1px solid #ffffff; height: 201px; width: 291.6px;"><img src="motor.jpg" height="200" width="300" /></td>
+</tr>
+</tbody>
+</table>
+<p>La empresa de motores MOTORESA ha diseñado un nuevo motor de gasolina que pretende introducir en el mercado.</p>
+<p>Los ingenieros de la empresa saben que el consumo de gasolina depende de la velocidad a la que vaya el motor.</p>
+<p>Si llamamos <img src="eXe_LaTeX_math_2.5.gif"   /> a la velocidad, la función que proporciona el consumo de gasolina en función de la velocidad es</p>
+<p>\[f(x)=x^3+3x+1\]</p>
+<p>Para contrastar lo bueno que es el motor frente a sus competidores, han decidido basarse en la tasa de variación instantánea del consumo del motor a velocidad 1.</p>
+<p>Calcula esa tasa de variación instantánea.</p>
+</div>
+<div id="taquesQuestion0b93" class="block iDevice_content">
+
+</div>
+<form name="feedback-form-quesFeedback0b93" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b93text = "Solución";</script><input type="button" name="toggle-feedback-quesFeedback0b93" value="Solución" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<div id="feedback-quesFeedback0b93" class="feedback js-feedback js-hidden">
+<h3 class="js-sr-av">Retroalimentación</h3>
+<p>La tasa de variación instántanea es la derivada de la función \(f(x)\)  en el punto \(x=1\). En el siguiente vídeo podemos comprobar cómo se calcula:</p>
+<p><iframe width="500" height="412" style="display: block; margin-left: auto; margin-right: auto;" src="//www.youtube.com/embed/VztKv7qJn64" frameborder="0"></iframe></p></div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper ClozeIdevice em_iDevice em_iDevice_question" id="id94">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Actividad</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta94_21" class="block instructions iDevice_content">
+Calcula la derivada de cada una de las siguientes funciones en el punto que se indica:
+
+</div>
+
+    <div class="activity" id="activity-94_22"><form name="cloze-form-94_22" action="#" class="activity-form cloze-activity-form"><div id="cloze94_22"><input type="hidden" name="clozeFlag94_22.strictMarking" id="clozeFlag94_22.strictMarking" value="false"/>
+<input type="hidden" name="clozeFlag94_22.checkCaps" id="clozeFlag94_22.checkCaps" value="false"/>
+<input type="hidden" name="clozeFlag94_22.instantMarking" id="clozeFlag94_22.instantMarking" value="false"/>
+<p>
+1.- <img src="eXe_LaTeX_math_2.8.gif"  ></img>       <img src="eXe_LaTeX_math_4.6.gif"  ></img> <label for="clozeBlank94_22.0" class="sr-av">Rellenar huecos (1):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank94_22.0" style="width:1ch" /><span style="display:none" id="clozeAnswer94_22.0">JXUwMDZi
+</span> 
+</p>
+<p>
+2.- <img src="eXe_LaTeX_math_6.3.gif"  ></img>     <img src="eXe_LaTeX_math_8.5.gif"  ></img> <label for="clozeBlank94_22.1" class="sr-av">Rellenar huecos (2):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank94_22.1" style="width:1ch" /><span style="display:none" id="clozeAnswer94_22.1">JXUwMDYx
+</span> 
+</p>
+<p>
+3.- <img src="eXe_LaTeX_math_10.gif"  ></img>        <img src="eXe_LaTeX_math_12.1.gif"  ></img> <label for="clozeBlank94_22.2" class="sr-av">Rellenar huecos (3):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank94_22.2" style="width:2ch" /><span style="display:none" id="clozeAnswer94_22.2">JXUwMDY5JXUwMDAz
+</span> 
+</p>
+<div class="block iDevice_buttons"><p><input class="button" type="submit" name="submit94_22" value="Enviar"  id="submit94_22" />
+<input type="button" name="restart94_22" value="Reiniciar" style="display:none" id="restart94_22" onclick="$exe.cloze.restart('94_22')" />
+ <input type="button" name="94_22showAnswersButton" value="Mostrar las respuestas" style="display:none" id="showAnswersButton94_22" onclick="$exe.cloze.fillInputs('94_22')" />
+<span class="js-hidden js-warning">Habilitar JavaScript</span></p></div><div id="clozeScore94_22"></div></div></form></div></div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper ReflectionIdevice em_iDevice em_iDevice_reflection" id="id95">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Ejercicio</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta95_8" class="block iDevice_content">
+<p>Si tenemos la función</p>
+<p>\[ f(x)= \begin{cases} \begin{align*} 2x^2+1 &amp;\quad \text { si } x \leq 1 \\ x+2 &amp;\quad\text { si } x \gt 1 \end{align*} \end{cases} \]</p>
+<p>Comprueba si la función es derivable en \(x=1\). Reflexiona sobre el comportamiento de la derivada en ese punto.</p>
+</div>
+<form name="feedback-form-95_9" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedback95_9text = "Solución";</script><input type="button" name="toggle-feedback-95_9" value="Solución" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<div id="feedback-95_9" class="feedback js-feedback js-hidden">
+<h3 class="js-sr-av">Retroalimentación</h3>
+La derivada en ese punto no existe ya que las derivadas laterales existen, pero no coinciden.
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id='bottomPagination'>
+<div class="pagination noprt">
+<a href="11_tasa_de_variacin_media_y_tasa_de_variacin_instantnea.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="13_derivabilidad_de_una_funcin.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="siteFooter"><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+        return;
+    }
+
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+        'position': 'absolute',
+        'top': '5px',
+        'right': '10px',
+        'z-index': '1000',
+        'background': 'none',
+        'border': 'none',
+        'color': 'black',
+        'fontSize': '1.5rem',
+        'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+        var currentlyHidden = $headerBar.css('display') === 'none';
+        
+        if (currentlyHidden) {
+            $headerBar.show();
+            $pageTitle.show();
+            $siteNav.show();
+            $headerOptions.show();
+            $pageCounter.show(); // Mostrar el contador de páginas
+            $body.removeClass('no-nav').css('padding-top', '');
+            $content.css('max-width', ''); // Restaurar el ancho original
+            $body.css('max-width', ''); // Restaurar el ancho original
+            $content.css('width', ''); // Restaurar el ancho original
+            $toggleButton.text("▲");
+            $toggleButton.attr('title', "Maximizar área de lectura");
+            localStorage.setItem('headerHidden', false);
+        } else {
+            $headerBar.hide();
+            $pageTitle.hide();
+            $siteNav.hide();
+            $headerOptions.hide();
+            $pageCounter.hide(); // Esconder el contador de páginas
+            $body.addClass('no-nav').css('padding-top', '10px');
+            
+            // Solo aplicar max-width si no es 0%
+            if (newMaxWidth !== '0%') {
+                $content.css('max-width', newMaxWidth); // Expandir el contenido
+                $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+                $content.css('width', newMaxWidth); // Expandir el contenido
+            }
+            
+            $toggleButton.text("▼");
+            $toggleButton.attr('title', "Restaurar área de lectura");
+            localStorage.setItem('headerHidden', true);
+        }
+    }
+
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+        $headerBar.hide();
+        $pageTitle.hide();
+        $siteNav.hide();
+        $headerOptions.hide();
+        $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+        $body.addClass('no-nav').css('padding-top', '10px');
+        
+        // Solo aplicar max-width si no es 0%
+        if (newMaxWidth !== '0%') {
+            $content.css('max-width', newMaxWidth); // Expandir el contenido
+            $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+            $content.css('width', newMaxWidth); // Expandir el contenido
+        }
+        
+        $toggleButton.text("▼");
+        $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+        $headerBar.show();
+        $pageTitle.show();
+        $siteNav.show();
+        $headerOptions.show();
+        $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+        $body.removeClass('no-nav').css('padding-top', '');
+        $content.css('max-width', ''); // Restaurar el ancho original
+        $body.css('max-width', ''); // Restaurar el ancho original
+        $content.css('width', ''); // Restaurar el ancho original
+        $toggleButton.text("▲");
+        $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div></div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_adultos_js.js"></script></body></html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx5upauj-4bey53nmr">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>1.2. Concepto de derivada | Análisis II</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/form/form.js"></script><link rel="stylesheet" href="../idevices/form/form.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx5upauj-4bey53nmr" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Derivadas: Derivada. Interpretación geométrica. Cálculo de derivadas</a>
+</li>
+<li class="current-page-parent"> <a href="../html/1-introduccion-a-las-derivadas.html" class="daddy">1. Introducción a las derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/11-tasa-de-variacion-media-y-tasa-de-variacion-ins.html" class="no-ch">1.1. Tasa de variación media y tasa de variación instantánea</a>
+</li>
+<li class="active"> <a href="../html/12-concepto-de-derivada.html" class="active no-ch">1.2. Concepto de derivada</a>
+</li>
+<li> <a href="../html/13-derivabilidad-de-una-funcion.html" class="no-ch">1.3. Derivabilidad de una función</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/2-interpretacion-y-calculo-de-derivadas.html" class="daddy">2. Interpretación y cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/21-interpretacion-geometrica-de-la-derivada.html" class="no-ch">2.1. Interpretación geométrica de la derivada</a>
+</li>
+<li> <a href="../html/22-funcion-derivada-reglas-de-derivacion.html" class="no-ch">2.2. Función derivada. Reglas de derivación</a>
+</li>
+<li> <a href="../html/23-algebra-de-derivadas.html" class="no-ch">2.3. Álgebra de derivadas</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-especial-selectividad.html" class="no-ch">3. Especial Selectividad</a>
+</li>
+<li> <a href="../html/suplemento-calculo-de-derivadas.html" class="daddy">Suplemento: cálculo de derivadas</a>
+<ul class="other-section">
+<li> <a href="../html/derivadas-inmediatas.html" class="no-ch">Derivadas inmediatas</a>
+</li>
+<li> <a href="../html/operaciones-con-derivadas.html" class="no-ch">Operaciones con derivadas</a>
+</li>
+<li> <a href="../html/derivadas-compuestas-regla-de-la-cadena.html" class="no-ch">Derivadas compuestas. Regla de la cadena</a>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx5upauj-4bey53nmr" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis II</p>
+<p class="package-subtitle">Derivada. Interpretación geométrica. Cálculo de derivadas</p></div>
+<div class="page-header"><h1 class="page-title">1.2. Concepto de derivada</h1></div>
+</header><div id="page-content-page-mx5upauj-4bey53nmr" class="page-content">
+<article id="block-mx5upaul-hd3b5bgjw" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Derivada.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaul-d5jw21zzh" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaul-d5jw21zzh&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>Si tenemos una función \(f(x)\), llamamos <span style="color: #007932;"><strong>derivada</strong> </span>de la función en un punto \(x = a\) a la Tasa de Variación Instantánea de la función en el punto \(a\). Se denota como \(f'(a)\).</p>
+<p><br />Así, según la definición por límites, tenemos que:</p>
+<p><br />\[f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}\]</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br />Recuerda que para que esta derivada (\(f'(a)\)) exista, deben existir los límites laterales y coincidir.</p>
+<table border="0" cellpadding="15" style="width: 100%; background-color: #BFEDD2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>De la misma forma, podemos definir las <strong>derivadas laterales</strong> como:</p>
+<p><br /><strong><span style="color: #008000;">Derivada por la derecha</span></strong> (\(f'(a)^+\))</p>
+<p><br />Se calcula aproximando \(h\) a cero desde los valores positivos (\(h &gt; 0\)):</p>
+<p><br />\[f'(a)^+ = \lim_{h \to 0^+} \frac{f(a+h) - f(a)}{h}\]</p>
+<p><br /><span style="color: #008000;"><strong>Derivada por la izquierda</strong></span> (\(f'(a)^-\))</p>
+<p><br />Se calcula aproximando \(h\) a cero desde los valores negativos (\(h &lt; 0\)):</p>
+<p><br />\[f'(a)^- = \lim_{h \to 0^-} \frac{f(a+h) - f(a)}{h}\]</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><br /><strong>Condición de Existencia:</strong> La derivada \(f'(a)\) existe si, y solo si, las derivadas laterales existen y son iguales: \(f'(a)^+ = f'(a)^-\).</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx5vq5kk-uzgwp8meo" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796201046450-mcguzt16i" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796201046450-mcguzt16i&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+<div style="flex: 1 1 320px;">
+<p style="margin-top: 0px; text-align: justify;">La empresa de motores <strong>MOTORESA</strong> ha diseñado un nuevo motor de gasolina que pretende introducir en el mercado.</p>
+<p style="text-align: justify;">Los ingenieros de la empresa saben que el consumo de gasolina depende de la velocidad a la que vaya el motor. Si llamamos \(x\) a la velocidad, la función que proporciona el consumo de gasolina en función de la velocidad es:</p>
+<p style="margin: 12px 0px; text-align: justify;">\[f(x) = x^3 + 3x + 1\]</p>
+<p style="text-align: justify;">Para contrastar lo bueno que es el motor frente a sus competidores, han decidido basarse en la tasa de variación instantánea del consumo del motor a velocidad \(1\).</p>
+<p style="margin-bottom: 0;">Calcula esa tasa de variación instantánea.</p>
+</div>
+<div style="flex: 0 0 240px; margin: 0 auto; text-align: center;"><img src="../content/resources/motor.jpg" alt="Motor de gasolina MOTORESA" style="max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #bbdefb; background-color: #ffffff;" /></div>
+</div>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Cálculo de la tasa de variación instantánea en \(x = 1\)</h4>
+<p>La <strong>tasa de variación instantánea (TVI)</strong> de una función \(f(x)\) en un punto \(x = a\) se calcula mediante el límite de la tasa de variación media cuando el incremento \(h\) tiende a cero:</p>
+<p style="text-align: center; margin: 10px 0;">\[ \operatorname{TVI}(1) = \lim_{h \to 0} \frac{f(1 + h) - f(1)}{h} \]</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Calculamos \(\boldsymbol{f(1)}\) y \(\boldsymbol{f(1 + h)}\)</strong></p>
+<p style="text-align: center;">\[ f(1) = 1^3 + 3 \cdot 1 + 1 = 1 + 3 + 1 = 5 \]</p>
+<p>Para \(f(1 + h)\), desarrollamos el cubo del binomio \((1 + h)^3 = 1 + 3h + 3h^2 + h^3\):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ f(1 + h) = (1 + h)^3 + 3(1 + h) + 1 = (1 + 3h + 3h^2 + h^3) + (3 + 3h) + 1 = h^3 + 3h^2 + 6h + 5 \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Sustituimos en la fórmula y simplificamos</strong></p>
+<p style="text-align: center;">\[ \operatorname{TVI}(1) = \lim_{h \to 0} \frac{(h^3 + 3h^2 + 6h + 5) - 5}{h} = \lim_{h \to 0} \frac{h^3 + 3h^2 + 6h}{h} \]</p>
+<p>Sacamos factor común \(h\) en el numerador y simplificamos con el denominador:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \operatorname{TVI}(1) = \lim_{h \to 0} \frac{\cancel{h}(h^2 + 3h + 6)}{\cancel{h}} = \lim_{h \to 0} (h^2 + 3h + 6) \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Evaluamos el límite cuando \(\boldsymbol{h \to 0}\)</strong></p>
+<p style="text-align: center;">\[ \operatorname{TVI}(1) = 0^2 + 3 \cdot 0 + 6 = \boldsymbol{6} \]</p>
+<p style="margin-bottom: 0; font-size: 0.94em; color: #555555;"><em>Comprobación rápida mediante la derivada:</em> \(f'(x) = 3x^2 + 3 \implies f'(1) = 3 \cdot 1^2 + 3 = 6\).</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución final:</strong> La tasa de variación instantánea del consumo del motor a velocidad \(1\) es <strong>\(\boldsymbol{6}\)</strong>.</div>
+</div>
+<p>Puedes ver este ejercicio en video: <a href="https://youtu.be/VztKv7qJn64?si=7OpJVQpJlvgbLrDE" target="_blank" title="" rel="noopener"><img src="../content/resources/youtube.png" width="50" height="50" alt="" /></a></p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaul-n3e27ggib" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_completa.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Completa</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaul-0mxubv6xz" class="idevice_node form" data-idevice-path="../idevices/form/" data-idevice-type="form" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaul-0mxubv6xz&quot;,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;&quot;,&quot;passScoreMode&quot;:&quot;global&quot;,&quot;passScoreCustom&quot;:5,&quot;repeatActivity&quot;:true,&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;weighted&quot;:100,&quot;msgs&quot;:{&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgYouScore&quot;:&quot;Tu puntuación es&quot;,&quot;msgEndGameScore&quot;:&quot;Comience la partida antes de guardar la puntuación.&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgPassScore&quot;:&quot;Puntuación mínima necesaria para aprobar esta actividad: %s&quot;,&quot;msgTypeGame&quot;:&quot;Formulario&quot;,&quot;msgStartGame&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgSaveScore&quot;:&quot;Guardar la puntuación&quot;,&quot;msgResult&quot;:&quot;Resultado&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReset&quot;:&quot;Reiniciar&quot;,&quot;msgShowAnswers&quot;:&quot;Mostrar respuestas&quot;,&quot;msgTestResultPass&quot;:&quot;¡Felicidades! Has pasado la prueba&quot;,&quot;msgTestResultNotPass&quot;:&quot;Lo siento. Has fallado la prueba&quot;,&quot;msgTrueFalseHelp&quot;:&quot;Di si la afirmación es verdadera o falsa&quot;,&quot;msgDropdownHelp&quot;:&quot;Elige la respuesta correcta entre las opciones propuestas&quot;,&quot;msgFillHelp&quot;:&quot;Rellena los espacios en blanco con la palabra apropiada&quot;,&quot;msgSingleSelectionHelp&quot;:&quot;Opción múltiple con solo una respuesta correcta&quot;,&quot;msgMultipleSelectionHelp&quot;:&quot;Opción múltiple con varias respuestas correctas&quot;,&quot;msgPlayStart&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;msgSuggestion&quot;:&quot;Sugerencia&quot;,&quot;msgOk&quot;:&quot;Correcto&quot;,&quot;msgKO&quot;:&quot;Incorrecto&quot;,&quot;msgHide&quot;:&quot;Ocultar&quot;},&quot;id&quot;:&quot;idevice-mx5upaul-0mxubv6xz&quot;,&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:&quot;100&quot;,&quot;time&quot;:&quot;0&quot;,&quot;eXeFormInstructions&quot;:&quot;&lt;p&gt;Calcula la derivada de cada una de las siguientes funciones en el punto que se indica:&lt;/p&gt;&quot;,&quot;questionsData&quot;:[{&quot;id&quot;:&quot;1796201523155-K9QXF&quot;,&quot;activityType&quot;:&quot;fill&quot;,&quot;baseText&quot;:&quot;&lt;table border=\&quot;0\&quot; style=\&quot;width: 70%; height: 100px;\&quot;&gt;\n&lt;tbody&gt;\n&lt;tr style=\&quot;height: 33px;\&quot;&gt;\n&lt;td style=\&quot;width: 49.9554%; height: 33px;\&quot;&gt;1.- \\(f(x)=3x+4\\)   &lt;/td&gt;\n&lt;td style=\&quot;width: 49.9554%; height: 33px;\&quot;&gt;\\(f'(2)=\\)&lt;u&gt;3&lt;/u&gt; &lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr style=\&quot;height: 34px;\&quot;&gt;\n&lt;td style=\&quot;width: 49.9554%; height: 34px;\&quot;&gt;2.- \\(f(x)=2x^2+5x+3\\)&lt;/td&gt;\n&lt;td style=\&quot;width: 49.9554%; height: 34px;\&quot;&gt;\\(f'(1)=\\)&lt;u&gt;9&lt;/u&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;tr style=\&quot;height: 33px;\&quot;&gt;\n&lt;td style=\&quot;width: 49.9554%; height: 33px;\&quot;&gt;3.- \\(f(x)=4x^3\\)&lt;/td&gt;\n&lt;td style=\&quot;width: 49.9554%; height: 33px;\&quot;&gt;\\(f'(-1)=\\)&lt;u&gt;12&lt;/u&gt;&lt;/td&gt;\n&lt;/tr&gt;\n&lt;/tbody&gt;\n&lt;/table&gt;&quot;,&quot;feedbackRight&quot;:&quot;&quot;,&quot;feedbackWrong&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;wrongAnswersValue&quot;:&quot;&quot;,&quot;selectionType&quot;:&quot;single&quot;,&quot;answers&quot;:[],&quot;answer&quot;:&quot;1&quot;,&quot;capitalization&quot;:false,&quot;strict&quot;:false,&quot;order&quot;:0,&quot;customScore&quot;:1,&quot;time&quot;:0}],&quot;addBtnAnswers&quot;:true,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;showSlider&quot;:false}" data-idevice-template="form.html">
+<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-mx5upaul-0mxubv6xz" data-evaluationb="false" data-evaluationid=""></div>
+            <div id="frmMainContainer-idevice-mx5upaul-0mxubv6xz" class="form-IDevice" data-id="idevice-mx5upaul-0mxubv6xz">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Calcula la derivada de cada una de las siguientes funciones en el punto que se indica:</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-mx5upaul-0mxubv6xz">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-mx5upaul-0mxubv6xz" style="display:none;">
+                      <button  id="frmStartGame-idevice-mx5upaul-0mxubv6xz" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-mx5upaul-0mxubv6xz" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-mx5upaul-0mxubv6xz" > </div>
+                        <div id="frmCover-idevice-mx5upaul-0mxubv6xz" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-mx5upaul-0mxubv6xz" class="form-results-container inline">
+                        <div id="form-score-idevice-mx5upaul-0mxubv6xz" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-mx5upaul-0mxubv6xz" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-mx5upaul-0mxubv6xz" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-mx5upaul-0mxubv6xz" />
+                        <input id="form-button-reset-idevice-mx5upaul-0mxubv6xz" type="button" value="Reiniciar"
+                            data-id="idevice-mx5upaul-0mxubv6xz" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-mx5upaul-0mxubv6xz" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-mx5upaul-0mxubv6xz" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>
+</div>
+</div>
+</article><article id="block-mx5upaul-pr9042pzy" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx5upaul-oo3m0nlmx" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx5upaul-oo3m0nlmx&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Si tenemos la función:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} 2x^2 + 1 &amp; \text{si } x \leq 1 \\ x + 2 &amp; \text{si } x &gt; 1 \end{cases}\]</p>
+<p style="margin-bottom: 0;">Comprueba si la función es derivable en \(\boldsymbol{x = 1}\). Reflexiona sobre el comportamiento de la derivada en ese punto.</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Solución" data-text-a="Solución" data-text-b="Solución"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Estudio de la continuidad en \(x = 1\)</h4>
+<p>Antes de comprobar la derivabilidad, verificamos si \(f(x)\) es continua en \(x = 1\) (condición necesaria para ser derivable):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<ul style="margin-top: 0; margin-bottom: 6px;">
+<li>
+<p><strong>Valor de la función:</strong> \(f(1) = 2 \cdot 1^2 + 1 = 3\)</p>
+</li>
+<li>
+<p><strong>Límite por la izquierda:</strong> \(\displaystyle \lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} (2x^2 + 1) = 2 \cdot 1^2 + 1 = 3\)</p>
+</li>
+<li>
+<p><strong>Límite por la derecha:</strong> \(\displaystyle \lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} (x + 2) = 1 + 2 = 3\)</p>
+</li>
+</ul>
+<p style="margin-bottom: 0;">Como \(\displaystyle \lim_{x \to 1^-} f(x) = \lim_{x \to 1^+} f(x) = f(1) = 3\), la función <strong>es continua en \(x = 1\)</strong>.</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Estudio de la derivabilidad en \(x = 1\)</h4>
+<p>Calculamos la función derivada en cada rama abierta y evaluamos las <strong>derivadas laterales</strong> en \(x = 1\):</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="text-align: center; margin-top: 4px;">\[ f'(x) = \begin{cases} 4x &amp; \text{si } x &lt; 1 \\ 1 &amp; \text{si } x &gt; 1 \end{cases} \]</p>
+<ul style="margin-bottom: 6px;">
+<li>
+<p><strong>Derivada lateral por la izquierda:</strong> \(f'(1^-) = \displaystyle \lim_{x \to 1^-} (4x) = 4 \cdot 1 = \boldsymbol{4}\)</p>
+</li>
+<li>
+<p><strong>Derivada lateral por la derecha:</strong> \(f'(1^+) = \displaystyle \lim_{x \to 1^+} (1) = \boldsymbol{1}\)</p>
+</li>
+</ul>
+<p style="margin-bottom: 0;">Como \(f'(1^-) = 4 \neq 1 = f'(1^+)\), no existe \(f'(1)\) y, por tanto, <strong>la función no es derivable en \(x = 1\)</strong>.</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">3. Reflexión sobre el comportamiento de la derivada en \(x = 1\)</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<ul style="margin-top: 0; margin-bottom: 0;">
+<li style="text-align: justify;">
+<p><strong>Punto anguloso (vértice o pico):</strong> Aunque la gráfica no se rompe en \((1, 3)\) porque la función es continua, experimenta un cambio brusco de dirección. Por la izquierda la parábola llega con una pendiente muy pronunciada (\(m = 4\)), mientras que a partir de \(x = 1\) la recta continúa con una inclinación mucho más suave (\(m = 1\)).</p>
+</li>
+<li style="text-align: justify;">
+<p><strong>Ausencia de recta tangente única:</strong> Al no coincidir las pendientes laterales, no es posible trazar una única recta tangente en \((1, 3)\), sino dos semitangentes distintas.</p>
+</li>
+<li style="text-align: justify;">
+<p><strong>Salto en la función derivada:</strong> La función \(f'(x)\) presenta una <em>discontinuidad de salto finito</em> en \(x = 1\) (pasa bruscamente de valer \(4\) a valer \(1\)).</p>
+</li>
+</ul>
+</div>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 380 230" style="max-width: 380px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #bbdefb; border-radius: 6px;"> <defs> <marker id="arrowBlueDeriv" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 120, 190; sx=70, sy=32) --> <g stroke="#e3f2fd" stroke-width="1"> <line x1="50" y1="16" x2="50" y2="215"></line> <line x1="190" y1="16" x2="190" y2="215"></line> <line x1="260" y1="16" x2="260" y2="215"></line> <line x1="330" y1="16" x2="330" y2="215"></line> <line x1="25" y1="158" x2="360" y2="158"></line> <line x1="25" y1="126" x2="360" y2="126"></line> <line x1="25" y1="94" x2="360" y2="94"></line> <line x1="25" y1="62" x2="360" y2="62"></line> <line x1="25" y1="30" x2="360" y2="30"></line> </g> <!-- Ejes coordenados --> <line x1="22" y1="190" x2="362" y2="190" stroke="#455a64" stroke-width="1.3" marker-end="url(#arrowBlueDeriv)"></line> <text x="366" y="194" font-size="11.5" font-weight="bold" fill="#37474f">X</text> <line x1="120" y1="218" x2="120" y2="12" stroke="#455a64" stroke-width="1.3" marker-end="url(#arrowBlueDeriv)"></line> <text x="126" y="18" font-size="11.5" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="50" y1="187" x2="50" y2="193" stroke="#455a64"></line><text x="50" y="205">−1</text> <line x1="190" y1="187" x2="190" y2="193" stroke="#1565c0"></line><text x="190" y="205" font-weight="bold" fill="#1565c0">1</text> <line x1="260" y1="187" x2="260" y2="193" stroke="#455a64"></line><text x="260" y="205">2</text> <line x1="330" y1="187" x2="330" y2="193" stroke="#455a64"></line><text x="330" y="205">3</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="117" y1="158" x2="123" y2="158" stroke="#455a64"></line><text x="113" y="161">1</text> <line x1="117" y1="94" x2="123" y2="94" stroke="#1565c0"></line><text x="113" y="97" font-weight="bold" fill="#1565c0">3</text> <line x1="117" y1="30" x2="123" y2="30" stroke="#455a64"></line><text x="113" y="33">5</text> </g> <!-- Guías del punto (1, 3) --> <line x1="190" y1="94" x2="190" y2="190" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <line x1="120" y1="94" x2="190" y2="94" stroke="#90a4ae" stroke-width="1" stroke-dasharray="3,3"></line> <!-- Prolongación de la tangente izquierda (pendiente 4) --> <line x1="162" y1="145.2" x2="225" y2="30" stroke="#d84315" stroke-width="1.6" stroke-dasharray="5,3"></line> <text x="180" y="26" font-size="10.5" font-weight="bold" fill="#d84315">m⁻ = 4</text> <!-- Rama izquierda: y = 2x^2 + 1 para x <= 1 --> <path d="M 50,94 Q 120,222 190,94" fill="none" stroke="#1565c0" stroke-width="2.6"></path> <text x="34" y="82" font-size="11" font-weight="bold" fill="#1565c0">2x² + 1</text> <!-- Rama derecha: y = x + 2 para x > 1 --> <line x1="190" y1="94" x2="344" y2="23.6" stroke="#0288d1" stroke-width="2.6"></line> <text x="275" y="45" font-size="11" font-weight="bold" fill="#0288d1">x + 2 (m⁺ = 1)</text> <!-- Punto anguloso (1, 3) --> <circle cx="190" cy="94" r="4.8" fill="#d84315"></circle> <text x="200" y="106" font-size="11" font-weight="bold" fill="#0d47a1">Punto anguloso (1, 3)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión:</strong> La función es continua en \(x = 1\), pero <strong>no es derivable en \(x = 1\)</strong> porque sus derivadas laterales no coinciden (\(f'(1^-) = 4 \neq 1 = f'(1^+)\)), formando un punto anguloso en \((1, 3)\).</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/11-tasa-de-variacion-media-y-tasa-de-variacion-ins.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/13-derivabilidad-de-una-funcion.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter"><div id="siteFooterContent"><div id="siteUserFooter"> <div><script>
+// HACKeXe - https://hackexe.tiddlyhost.com
+// Maximiza el área de lectura v2.1
+document.addEventListener("DOMContentLoaded", function() {
+    // Definir el nuevo valor de max-width
+    var newMaxWidth = '100%'; // Cambia este valor a '0%' si no quieres que el ancho cambie. Puedes poner otro %, por ejemplo '100%'
+    // Verificar si la página tiene una meta etiqueta con name="generator"
+    var hasGeneratorMeta = document.querySelector('meta[name="generator"]');
+    
+    // Si no existe la etiqueta meta con name="generator", abortar la ejecución del script
+    if (!hasGeneratorMeta) {
+   return;
+    }
+    // Identificar elementos del DOM
+    var $headerBar = $("#header");
+    var $pageTitle = $('h1');
+    var $body = $('body');
+    var $siteNav = $('#siteNav');
+    var $headerOptions = $('#header-options');
+    var $pageCounter = $('.page-counter'); // Selector para el contador de páginas
+    var $content = $('#content'); // Selector para el contenido principal
+    // Añadir transiciones suaves a los elementos que cambian de ancho
+    $content.css('transition', 'max-width 0.5s ease, width 0.5s ease');
+    $body.css('transition', 'max-width 0.5s ease');
+    // Verificar el estado almacenado para la visibilidad de la cabecera y menú
+    var isHeaderHidden = localStorage.getItem('headerHidden') === 'true';
+    // Crear el botón con lógica de flechas y aplicar estilos para fijarlo en la posición deseada
+    var $toggleButton = $('<button id="toggle-nav">' + (isHeaderHidden ? "▼" : "▲") + '</button>').css({
+   'position': 'absolute',
+   'top': '5px',
+   'right': '10px',
+   'z-index': '1000',
+   'background': 'none',
+   'border': 'none',
+   'color': 'black',
+   'fontSize': '1.5rem',
+   'cursor': 'pointer'
+    }).attr('title', isHeaderHidden ? "Restaurar área de lectura" : "Maximizar área de lectura");
+    // Añadir el botón al cuerpo de la página para asegurar que siempre esté visible y fuera del flujo normal de elementos
+    $('body').append($toggleButton);
+    // Función para alternar la visibilidad de la cabecera, el menú, el contador de páginas y otras opciones
+    function toggleHeaderAndMenu() {
+   var currentlyHidden = $headerBar.css('display') === 'none';
+   
+   if (currentlyHidden) {
+  $headerBar.show();
+  $pageTitle.show();
+  $siteNav.show();
+  $headerOptions.show();
+  $pageCounter.show(); // Mostrar el contador de páginas
+  $body.removeClass('no-nav').css('padding-top', '');
+  $content.css('max-width', ''); // Restaurar el ancho original
+  $body.css('max-width', ''); // Restaurar el ancho original
+  $content.css('width', ''); // Restaurar el ancho original
+  $toggleButton.text("▲");
+  $toggleButton.attr('title', "Maximizar área de lectura");
+  localStorage.setItem('headerHidden', false);
+   } else {
+  $headerBar.hide();
+  $pageTitle.hide();
+  $siteNav.hide();
+  $headerOptions.hide();
+  $pageCounter.hide(); // Esconder el contador de páginas
+  $body.addClass('no-nav').css('padding-top', '10px');
+  
+  // Solo aplicar max-width si no es 0%
+  if (newMaxWidth !== '0%') {
+ $content.css('max-width', newMaxWidth); // Expandir el contenido
+ $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+ $content.css('width', newMaxWidth); // Expandir el contenido
+  }
+  
+  $toggleButton.text("▼");
+  $toggleButton.attr('title', "Restaurar área de lectura");
+  localStorage.setItem('headerHidden', true);
+   }
+    }
+    // Asignar evento de clic al botón
+    $toggleButton.on('click', toggleHeaderAndMenu);
+    // Inicializar el estado de la visibilidad de la cabecera, el menú y el contador de páginas
+    if (isHeaderHidden) {
+   $headerBar.hide();
+   $pageTitle.hide();
+   $siteNav.hide();
+   $headerOptions.hide();
+   $pageCounter.hide(); // Inicialmente esconder el contador de páginas
+   $body.addClass('no-nav').css('padding-top', '10px');
+   
+   // Solo aplicar max-width si no es 0%
+   if (newMaxWidth !== '0%') {
+  $content.css('max-width', newMaxWidth); // Expandir el contenido
+  $body.css('max-width', newMaxWidth); // Expandir el cuerpo
+  $content.css('width', newMaxWidth); // Expandir el contenido
+   }
+   
+   $toggleButton.text("▼");
+   $toggleButton.attr('title', "Restaurar área de lectura");
+    } else {
+   $headerBar.show();
+   $pageTitle.show();
+   $siteNav.show();
+   $headerOptions.show();
+   $pageCounter.show(); // Inicialmente mostrar el contador de páginas
+   $body.removeClass('no-nav').css('padding-top', '');
+   $content.css('max-width', ''); // Restaurar el ancho original
+   $body.css('max-width', ''); // Restaurar el ancho original
+   $content.css('width', ''); // Restaurar el ancho original
+   $toggleButton.text("▲");
+   $toggleButton.attr('title', "Maximizar área de lectura");
+    }
+});
+</script>
+</div>
+</div></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
